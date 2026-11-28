@@ -1,17 +1,15 @@
 {
-    "@speed-highlight/core@2.1.0": {
+    "@speed-highlight/core@2.2.3": {
         "licenses": "CC0-1.0",
         "repository": "https://github.com/speed-highlight/core",
         "publisher": "matubu",
-        "email": "hi@mathias.ninja",
         "path": "node_modules/@speed-highlight/core",
-        "licenseFile": "downloads/@speed-highlight/core@2.1.0-LICENSE.txt"
+        "licenseFile": "downloads/@speed-highlight/core@2.2.3-LICENSE.txt"
     },
     "character-entities-legacy@3.0.0": {
         "licenses": "MIT",
         "repository": "https://github.com/wooorm/character-entities-legacy",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/character-entities-legacy",
         "licenseFile": "downloads/character-entities-legacy@3.0.0-LICENSE.txt"
     },
@@ -19,7 +17,6 @@
         "licenses": "MIT",
         "repository": "https://github.com/wooorm/character-reference-invalid",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/character-reference-invalid",
         "licenseFile": "downloads/character-reference-invalid@2.0.1-LICENSE.txt"
     },
@@ -27,7 +24,6 @@
         "licenses": "MIT",
         "repository": "https://github.com/wooorm/decode-named-character-reference",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/decode-named-character-reference",
         "licenseFile": "downloads/decode-named-character-reference@1.2.0-LICENSE.txt"
     },
@@ -35,7 +31,6 @@
         "licenses": "MIT",
         "repository": "https://github.com/wooorm/is-alphabetical",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/is-alphabetical",
         "licenseFile": "downloads/is-alphabetical@2.0.1-LICENSE.txt"
     },
@@ -43,7 +38,6 @@
         "licenses": "MIT",
         "repository": "https://github.com/wooorm/is-alphanumerical",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/is-alphanumerical",
         "licenseFile": "downloads/is-alphanumerical@2.0.1-LICENSE.txt"
     },
@@ -51,7 +45,6 @@
         "licenses": "MIT",
         "repository": "https://github.com/wooorm/is-decimal",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/is-decimal",
         "licenseFile": "downloads/is-decimal@2.0.1-LICENSE.txt"
     },
@@ -59,15 +52,13 @@
         "licenses": "MIT",
         "repository": "https://github.com/wooorm/is-hexadecimal",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/is-hexadecimal",
         "licenseFile": "downloads/is-hexadecimal@2.0.1-LICENSE.txt"
     },
     "micromark-core-commonmark@2.0.3": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-core-commonmark",
         "licenseFile": "downloads/micromark-core-commonmark@2.0.3-LICENSE.txt"
     },
@@ -75,7 +66,6 @@
         "licenses": "MIT",
         "repository": "https://github.com/micromark/micromark-extension-directive",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-extension-directive",
         "licenseFile": "downloads/micromark-extension-directive@4.0.0-LICENSE.txt"
     },
@@ -83,151 +73,132 @@
         "licenses": "MIT",
         "repository": "https://github.com/micromark/micromark-extension-gfm-table",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-extension-gfm-table",
         "licenseFile": "downloads/micromark-extension-gfm-table@2.1.2-LICENSE.txt"
     },
     "micromark-factory-destination@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-factory-destination",
         "licenseFile": "downloads/micromark-factory-destination@2.0.1-LICENSE.txt"
     },
     "micromark-factory-label@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-factory-label",
         "licenseFile": "downloads/micromark-factory-label@2.0.1-LICENSE.txt"
     },
     "micromark-factory-space@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-factory-space",
         "licenseFile": "downloads/micromark-factory-space@2.0.1-LICENSE.txt"
     },
     "micromark-factory-title@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-factory-title",
         "licenseFile": "downloads/micromark-factory-title@2.0.1-LICENSE.txt"
     },
     "micromark-factory-whitespace@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-factory-whitespace",
         "licenseFile": "downloads/micromark-factory-whitespace@2.0.1-LICENSE.txt"
     },
     "micromark-util-character@2.1.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-character",
         "licenseFile": "downloads/micromark-util-character@2.1.1-LICENSE.txt"
     },
     "micromark-util-chunked@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-chunked",
         "licenseFile": "downloads/micromark-util-chunked@2.0.1-LICENSE.txt"
     },
     "micromark-util-classify-character@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-classify-character",
         "licenseFile": "downloads/micromark-util-classify-character@2.0.1-LICENSE.txt"
     },
     "micromark-util-combine-extensions@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-combine-extensions",
         "licenseFile": "downloads/micromark-util-combine-extensions@2.0.1-LICENSE.txt"
     },
     "micromark-util-decode-numeric-character-reference@2.0.2": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-decode-numeric-character-reference",
         "licenseFile": "downloads/micromark-util-decode-numeric-character-reference@2.0.2-LICENSE.txt"
     },
     "micromark-util-edit-map@1.0.0": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-edit-map",
         "licenseFile": "downloads/micromark-util-edit-map@1.0.0-LICENSE.txt"
     },
     "micromark-util-encode@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-encode",
         "licenseFile": "downloads/micromark-util-encode@2.0.1-LICENSE.txt"
     },
     "micromark-util-html-tag-name@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-html-tag-name",
         "licenseFile": "downloads/micromark-util-html-tag-name@2.0.1-LICENSE.txt"
     },
     "micromark-util-normalize-identifier@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-normalize-identifier",
         "licenseFile": "downloads/micromark-util-normalize-identifier@2.0.1-LICENSE.txt"
     },
     "micromark-util-resolve-all@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-resolve-all",
         "licenseFile": "downloads/micromark-util-resolve-all@2.0.1-LICENSE.txt"
     },
     "micromark-util-sanitize-uri@2.0.1": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-sanitize-uri",
         "licenseFile": "downloads/micromark-util-sanitize-uri@2.0.1-LICENSE.txt"
     },
     "micromark-util-subtokenize@2.1.0": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark-util-subtokenize",
         "licenseFile": "downloads/micromark-util-subtokenize@2.1.0-LICENSE.txt"
     },
     "micromark@4.0.3": {
         "licenses": "MIT",
-        "repository": "https://github.com/micromark/micromark.git#main",
+        "repository": "https://github.com/micromark/micromark",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/micromark",
         "licenseFile": "downloads/micromark@4.0.3-LICENSE.txt"
     },
@@ -235,7 +206,6 @@
         "licenses": "MIT",
         "repository": "https://github.com/wooorm/parse-entities",
         "publisher": "Titus Wormer",
-        "email": "tituswormer@gmail.com",
         "path": "node_modules/parse-entities",
         "licenseFile": "downloads/parse-entities@4.0.2-LICENSE.txt"
     }

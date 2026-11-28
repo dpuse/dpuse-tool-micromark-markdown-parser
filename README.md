@@ -3,9 +3,10 @@
 <!-- OPENING_START -->
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![DPUse version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.dpuse.app%2Fconfigs%2Fdpuse-tool-micromark-markdown-parser&query=%24.data.version&prefix=v&label=DPUse&color=f6821f)](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/releases/latest)
-[![npm version](https://img.shields.io/npm/v/@dpuse/dpuse-tool-micromark-markdown-parser?color=cb3837&label=npm)](https://www.npmjs.com/package/@dpuse/dpuse-tool-micromark-markdown-parser)
 [![CI](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/codeql.yml/badge.svg)](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/security/code-scanning)
+[![DPUse version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.dpuse.app%2Fconfigs%2Fdpuse-tool-micromark-markdown-parser&query=%24.data.version&prefix=v&label=DPUse&color=blue)](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/releases/latest)
+[![npm version](https://img.shields.io/npm/v/@dpuse/dpuse-tool-micromark-markdown-parser?label=npm)](https://www.npmjs.com/package/@dpuse/dpuse-tool-micromark-markdown-parser)
 
 A library that wraps the Micromark markdown parser and Speed Highlight code highlighter.
 
@@ -13,15 +14,15 @@ A library that wraps the Micromark markdown parser and Speed Highlight code high
 
 ## About DPUse
 
-[DPUse](https://www.dpuse.app) (Data Positioning & Use) is an in-browser application that positions your data for use through three core activities: sourcing, contextualising, and publishing.
+DPUse (Data Positioning & Use) is a browser-based app that helps you prepare your data for use in two main steps: Sourcing and Contextualising. Once your data is contextualised, Presentations and Cookbooks give you two ways to put it to use.
 
-**Sourcing** uses a library of [Connectors](https://www.dpuse.app/connectors) to establish [Connections](https://www.dpuse.app) to applications, databases, file stores, and curated datasets; these connections are subsequently used to configure structured [Data Views](https://www.dpuse.app) from the underlying sources.
+**Sourcing** uses Connectors to link to applications, databases, file stores, and curated datasets. These Connections help you set up tabular Data Views from your sources.
 
-**Contextualising** extracts chronological events from those [Data Views](https://www.dpuse.app) and maps them into comprehensive [Context Models](https://www.dpuse.app). This gives the DPUse Engine the structural framework needed to generate deterministic transactions, facts, or observations.
+**Contextualising** maps events from your Data Views to detailed Context Models. These models give the DPUse Engine the structure it needs to create clear transactions, facts, or observations.
 
-**Publishing** uses a library of [Presenters](https://www.dpuse.app) to render standard [Presentations](https://www.dpuse.app) immediately using the contextualised data; additionally, [Cookbooks](https://www.dpuse.app) of [Recipes](https://www.dpuse.app) let you build Data Apps using your preferred tools.
+**Presentations** use ready-made Presenters to show your contextualised data in a meaningful way as soon as it's ready.
 
-In addition, DPUse provides [Tools](https://www.dpuse.app) used by the application, and you can use them to construct connectors and presenters.
+**Cookbooks** of Recipes guide you in building Data Apps, and additional Presenters, with your contextualised data using your preferred tools.
 
 ## Introduction
 
@@ -50,6 +51,8 @@ This [package](https://www.npmjs.com/package/@dpuse/dpuse-tool-micromark-markdow
 npm install @dpuse/dpuse-tool-micromark-markdown-parser
 ```
 
+_Requires [Node.js](https://nodejs.org/) 24 or later, [npm](https://www.npmjs.com/) 12 or later._
+
 To work on the source instead, clone this repository.
 
 ```bash
@@ -58,9 +61,17 @@ cd dpuse-tool-micromark-markdown-parser
 npm install
 ```
 
-_Requires [Node.js](https://nodejs.org/) 24 or later, [npm](https://www.npmjs.com/) 12 or later, and [TypeScript](https://www.typescriptlang.org/) 6.0.3 or later._
+_Working on the source also requires [TypeScript](https://www.typescriptlang.org/) 6.0.3 or a later 6.0 release. Later versions, including TypeScript 7, are not supported yet._
 
 This repository is managed using the common set of actions provided by [@dpuse/dpuse-development](https://github.com/dpuse/dpuse-development). See the `scripts` block in [package.json](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/blob/main/package.json) for details.
+
+### Release Status
+
+DPUse is a new product, and this package is a release candidate: complete and in use across DPUse, but not yet at its first stable release.
+
+The last number of the version increases with every push to GitHub, whether or not that push is released, so the versions of consecutive releases can skip numbers, for example from 1.1.120 to 1.1.124. Until the first stable release, any release may include changes that need updates in the projects that use it, so depend on an exact version to avoid unexpected changes. Once stable, versions will follow [Semantic Versioning](https://semver.org): breaking changes in the first number, new features in the second and fixes in the last.
+
+Every release is listed on the [Releases](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/releases) page.
 
 <!-- USAGE_END -->
 
@@ -70,101 +81,101 @@ There's no need to install this library manually. Once released, it is uploaded 
 
 ## Dependency Licenses
 
-License data is updated each time `npm run document` is run, using [license-checker](https://github.com/RSeidelsohn/license-checker-rseidelsohn). The following table lists every package whose code, styles or assets are included in this project's build, as recorded by the build itself. Modules loaded at run time are not included; each documents its own. These dependencies have been checked and confirmed to use CC0-1.0 or MIT, all of which allow commercial use. All are used unmodified, so any licence conditions that apply only to modified versions are not triggered. Developers cloning this repository should independently verify development dependencies.
+License data is updated each time `npm run document` is run, using [CycloneDX](https://github.com/CycloneDX/cyclonedx-node-npm). The following table lists every package whose code, styles or assets are included in this project's build, as recorded by the build itself. Modules loaded at run time are not included; each documents its own. These dependencies have been checked and confirmed to use CC0-1.0 or MIT, all of which allow commercial use. All are used as published. Where the build has to adjust a dependency so it can be bundled, the adjustment only affects how its files are located and loaded, never what the code does. Developers cloning this repository should independently verify development dependencies.
 
-| Dependency                                                                                           | Version | License(s) | Document                                                                                          |
-| :--------------------------------------------------------------------------------------------------- | :-----: | :--------- | :------------------------------------------------------------------------------------------------ |
-| [@speed-highlight/core](https://github.com/speed-highlight/core)                                     |  2.1.0  | CC0-1.0    | [LICENSE](licenses/downloads/@speed-highlight/core@2.1.0-LICENSE.txt)                             |
-| [character-entities-legacy](https://github.com/wooorm/character-entities-legacy)                     |  3.0.0  | MIT        | [LICENSE](licenses/downloads/character-entities-legacy@3.0.0-LICENSE.txt)                         |
-| [character-reference-invalid](https://github.com/wooorm/character-reference-invalid)                 |  2.0.1  | MIT        | [LICENSE](licenses/downloads/character-reference-invalid@2.0.1-LICENSE.txt)                       |
-| [decode-named-character-reference](https://github.com/wooorm/decode-named-character-reference)       |  1.2.0  | MIT        | [LICENSE](licenses/downloads/decode-named-character-reference@1.2.0-LICENSE.txt)                  |
-| [is-alphabetical](https://github.com/wooorm/is-alphabetical)                                         |  2.0.1  | MIT        | [LICENSE](licenses/downloads/is-alphabetical@2.0.1-LICENSE.txt)                                   |
-| [is-alphanumerical](https://github.com/wooorm/is-alphanumerical)                                     |  2.0.1  | MIT        | [LICENSE](licenses/downloads/is-alphanumerical@2.0.1-LICENSE.txt)                                 |
-| [is-decimal](https://github.com/wooorm/is-decimal)                                                   |  2.0.1  | MIT        | [LICENSE](licenses/downloads/is-decimal@2.0.1-LICENSE.txt)                                        |
-| [is-hexadecimal](https://github.com/wooorm/is-hexadecimal)                                           |  2.0.1  | MIT        | [LICENSE](licenses/downloads/is-hexadecimal@2.0.1-LICENSE.txt)                                    |
-| [micromark](https://github.com/micromark/micromark.git#main)                                         |  4.0.3  | MIT        | [LICENSE](licenses/downloads/micromark@4.0.3-LICENSE.txt)                                         |
-| [micromark-core-commonmark](https://github.com/micromark/micromark.git#main)                         |  2.0.3  | MIT        | [LICENSE](licenses/downloads/micromark-core-commonmark@2.0.3-LICENSE.txt)                         |
-| [micromark-extension-directive](https://github.com/micromark/micromark-extension-directive)          |  4.0.0  | MIT        | [LICENSE](licenses/downloads/micromark-extension-directive@4.0.0-LICENSE.txt)                     |
-| [micromark-extension-gfm-table](https://github.com/micromark/micromark-extension-gfm-table)          |  2.1.2  | MIT        | [LICENSE](licenses/downloads/micromark-extension-gfm-table@2.1.2-LICENSE.txt)                     |
-| [micromark-factory-destination](https://github.com/micromark/micromark.git#main)                     |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-factory-destination@2.0.1-LICENSE.txt)                     |
-| [micromark-factory-label](https://github.com/micromark/micromark.git#main)                           |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-factory-label@2.0.1-LICENSE.txt)                           |
-| [micromark-factory-space](https://github.com/micromark/micromark.git#main)                           |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-factory-space@2.0.1-LICENSE.txt)                           |
-| [micromark-factory-title](https://github.com/micromark/micromark.git#main)                           |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-factory-title@2.0.1-LICENSE.txt)                           |
-| [micromark-factory-whitespace](https://github.com/micromark/micromark.git#main)                      |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-factory-whitespace@2.0.1-LICENSE.txt)                      |
-| [micromark-util-character](https://github.com/micromark/micromark.git#main)                          |  2.1.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-character@2.1.1-LICENSE.txt)                          |
-| [micromark-util-chunked](https://github.com/micromark/micromark.git#main)                            |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-chunked@2.0.1-LICENSE.txt)                            |
-| [micromark-util-classify-character](https://github.com/micromark/micromark.git#main)                 |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-classify-character@2.0.1-LICENSE.txt)                 |
-| [micromark-util-combine-extensions](https://github.com/micromark/micromark.git#main)                 |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-combine-extensions@2.0.1-LICENSE.txt)                 |
-| [micromark-util-decode-numeric-character-reference](https://github.com/micromark/micromark.git#main) |  2.0.2  | MIT        | [LICENSE](licenses/downloads/micromark-util-decode-numeric-character-reference@2.0.2-LICENSE.txt) |
-| [micromark-util-edit-map](https://github.com/micromark/micromark.git#main)                           |  1.0.0  | MIT        | [LICENSE](licenses/downloads/micromark-util-edit-map@1.0.0-LICENSE.txt)                           |
-| [micromark-util-encode](https://github.com/micromark/micromark.git#main)                             |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-encode@2.0.1-LICENSE.txt)                             |
-| [micromark-util-html-tag-name](https://github.com/micromark/micromark.git#main)                      |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-html-tag-name@2.0.1-LICENSE.txt)                      |
-| [micromark-util-normalize-identifier](https://github.com/micromark/micromark.git#main)               |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-normalize-identifier@2.0.1-LICENSE.txt)               |
-| [micromark-util-resolve-all](https://github.com/micromark/micromark.git#main)                        |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-resolve-all@2.0.1-LICENSE.txt)                        |
-| [micromark-util-sanitize-uri](https://github.com/micromark/micromark.git#main)                       |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-sanitize-uri@2.0.1-LICENSE.txt)                       |
-| [micromark-util-subtokenize](https://github.com/micromark/micromark.git#main)                        |  2.1.0  | MIT        | [LICENSE](licenses/downloads/micromark-util-subtokenize@2.1.0-LICENSE.txt)                        |
-| [parse-entities](https://github.com/wooorm/parse-entities)                                           |  4.0.2  | MIT        | [LICENSE](licenses/downloads/parse-entities@4.0.2-LICENSE.txt)                                    |
+| Dependency                                                                                     | Version | License(s) | Document                                                                                          |
+| :--------------------------------------------------------------------------------------------- | :-----: | :--------- | :------------------------------------------------------------------------------------------------ |
+| [@speed-highlight/core](https://github.com/speed-highlight/core)                               |  2.2.3  | CC0-1.0    | [LICENSE](licenses/downloads/@speed-highlight/core@2.2.3-LICENSE.txt)                             |
+| [character-entities-legacy](https://github.com/wooorm/character-entities-legacy)               |  3.0.0  | MIT        | [LICENSE](licenses/downloads/character-entities-legacy@3.0.0-LICENSE.txt)                         |
+| [character-reference-invalid](https://github.com/wooorm/character-reference-invalid)           |  2.0.1  | MIT        | [LICENSE](licenses/downloads/character-reference-invalid@2.0.1-LICENSE.txt)                       |
+| [decode-named-character-reference](https://github.com/wooorm/decode-named-character-reference) |  1.2.0  | MIT        | [LICENSE](licenses/downloads/decode-named-character-reference@1.2.0-LICENSE.txt)                  |
+| [is-alphabetical](https://github.com/wooorm/is-alphabetical)                                   |  2.0.1  | MIT        | [LICENSE](licenses/downloads/is-alphabetical@2.0.1-LICENSE.txt)                                   |
+| [is-alphanumerical](https://github.com/wooorm/is-alphanumerical)                               |  2.0.1  | MIT        | [LICENSE](licenses/downloads/is-alphanumerical@2.0.1-LICENSE.txt)                                 |
+| [is-decimal](https://github.com/wooorm/is-decimal)                                             |  2.0.1  | MIT        | [LICENSE](licenses/downloads/is-decimal@2.0.1-LICENSE.txt)                                        |
+| [is-hexadecimal](https://github.com/wooorm/is-hexadecimal)                                     |  2.0.1  | MIT        | [LICENSE](licenses/downloads/is-hexadecimal@2.0.1-LICENSE.txt)                                    |
+| [micromark](https://github.com/micromark/micromark)                                            |  4.0.3  | MIT        | [LICENSE](licenses/downloads/micromark@4.0.3-LICENSE.txt)                                         |
+| [micromark-core-commonmark](https://github.com/micromark/micromark)                            |  2.0.3  | MIT        | [LICENSE](licenses/downloads/micromark-core-commonmark@2.0.3-LICENSE.txt)                         |
+| [micromark-extension-directive](https://github.com/micromark/micromark-extension-directive)    |  4.0.0  | MIT        | [LICENSE](licenses/downloads/micromark-extension-directive@4.0.0-LICENSE.txt)                     |
+| [micromark-extension-gfm-table](https://github.com/micromark/micromark-extension-gfm-table)    |  2.1.2  | MIT        | [LICENSE](licenses/downloads/micromark-extension-gfm-table@2.1.2-LICENSE.txt)                     |
+| [micromark-factory-destination](https://github.com/micromark/micromark)                        |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-factory-destination@2.0.1-LICENSE.txt)                     |
+| [micromark-factory-label](https://github.com/micromark/micromark)                              |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-factory-label@2.0.1-LICENSE.txt)                           |
+| [micromark-factory-space](https://github.com/micromark/micromark)                              |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-factory-space@2.0.1-LICENSE.txt)                           |
+| [micromark-factory-title](https://github.com/micromark/micromark)                              |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-factory-title@2.0.1-LICENSE.txt)                           |
+| [micromark-factory-whitespace](https://github.com/micromark/micromark)                         |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-factory-whitespace@2.0.1-LICENSE.txt)                      |
+| [micromark-util-character](https://github.com/micromark/micromark)                             |  2.1.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-character@2.1.1-LICENSE.txt)                          |
+| [micromark-util-chunked](https://github.com/micromark/micromark)                               |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-chunked@2.0.1-LICENSE.txt)                            |
+| [micromark-util-classify-character](https://github.com/micromark/micromark)                    |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-classify-character@2.0.1-LICENSE.txt)                 |
+| [micromark-util-combine-extensions](https://github.com/micromark/micromark)                    |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-combine-extensions@2.0.1-LICENSE.txt)                 |
+| [micromark-util-decode-numeric-character-reference](https://github.com/micromark/micromark)    |  2.0.2  | MIT        | [LICENSE](licenses/downloads/micromark-util-decode-numeric-character-reference@2.0.2-LICENSE.txt) |
+| [micromark-util-edit-map](https://github.com/micromark/micromark)                              |  1.0.0  | MIT        | [LICENSE](licenses/downloads/micromark-util-edit-map@1.0.0-LICENSE.txt)                           |
+| [micromark-util-encode](https://github.com/micromark/micromark)                                |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-encode@2.0.1-LICENSE.txt)                             |
+| [micromark-util-html-tag-name](https://github.com/micromark/micromark)                         |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-html-tag-name@2.0.1-LICENSE.txt)                      |
+| [micromark-util-normalize-identifier](https://github.com/micromark/micromark)                  |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-normalize-identifier@2.0.1-LICENSE.txt)               |
+| [micromark-util-resolve-all](https://github.com/micromark/micromark)                           |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-resolve-all@2.0.1-LICENSE.txt)                        |
+| [micromark-util-sanitize-uri](https://github.com/micromark/micromark)                          |  2.0.1  | MIT        | [LICENSE](licenses/downloads/micromark-util-sanitize-uri@2.0.1-LICENSE.txt)                       |
+| [micromark-util-subtokenize](https://github.com/micromark/micromark)                           |  2.1.0  | MIT        | [LICENSE](licenses/downloads/micromark-util-subtokenize@2.1.0-LICENSE.txt)                        |
+| [parse-entities](https://github.com/wooorm/parse-entities)                                     |  4.0.2  | MIT        | [LICENSE](licenses/downloads/parse-entities@4.0.2-LICENSE.txt)                                    |
 
 ### Dependency Tree
 
 The dependency tree below shows how each package in the table above is reached — direct and transitive — along with its installed version, release date, and update status. A package that does not ship itself, such as one whose parts are bundled separately, is left out and what ships beneath it is shown in its place. Packages flagged ❗ have a newer version available; ⚠️ indicates a package that hasn't been updated in the last 6 months or longer. Neither flag necessarily indicates a problem: we let new releases stabilise before upgrading, and some packages are mature and stable (have limited or no dependencies), so they require no active development.
 
-- **[@speed-highlight/core](https://github.com/speed-highlight/core)** 2.1.0 — 1 mth ago: 2026-08-25
-- **[micromark-extension-directive](https://github.com/micromark/micromark-extension-directive)** 4.0.0 — 19 mths ago: 2025-02-27 ⚠️
-    - **[micromark-factory-space](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — this month: 2026-09-26 ❗
-        - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-    - **[micromark-factory-whitespace](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-factory-space](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — this month: 2026-09-26 ❗
-        - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-    - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-    - **[parse-entities](https://github.com/wooorm/parse-entities)** 4.0.2 — 21 mths ago: 2024-12-13 ⚠️
-        - **[character-entities-legacy](https://github.com/wooorm/character-entities-legacy)** 3.0.0 — 59 mths ago: 2021-10-29 ⚠️
-        - **[character-reference-invalid](https://github.com/wooorm/character-reference-invalid)** 2.0.1 — 59 mths ago: 2021-10-27 ⚠️
-        - **[decode-named-character-reference](https://github.com/wooorm/decode-named-character-reference)** 1.2.0 — 15 mths ago: 2025-06-14 ⚠️ → latest: 1.3.0 — 8 mths ago: 2026-01-19 ⚠️ ❗
-        - **[is-alphanumerical](https://github.com/wooorm/is-alphanumerical)** 2.0.1 — 59 mths ago: 2021-11-04 ⚠️
-            - **[is-alphabetical](https://github.com/wooorm/is-alphabetical)** 2.0.1 — 59 mths ago: 2021-11-04 ⚠️
-            - **[is-decimal](https://github.com/wooorm/is-decimal)** 2.0.1 — 59 mths ago: 2021-11-04 ⚠️
-        - **[is-decimal](https://github.com/wooorm/is-decimal)** 2.0.1 — 59 mths ago: 2021-11-04 ⚠️
-        - **[is-hexadecimal](https://github.com/wooorm/is-hexadecimal)** 2.0.1 — 59 mths ago: 2021-11-04 ⚠️
-- **[micromark-extension-gfm-table](https://github.com/micromark/micromark-extension-gfm-table)** 2.1.2 — this month: 2026-09-11
-    - **[micromark-factory-space](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — this month: 2026-09-26 ❗
-    - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-- **[micromark](https://github.com/micromark/micromark.git#main)** 4.0.3 — this month: 2026-09-26
-    - **[decode-named-character-reference](https://github.com/wooorm/decode-named-character-reference)** 1.2.0 — 15 mths ago: 2025-06-14 ⚠️ → latest: 1.3.0 — 8 mths ago: 2026-01-19 ⚠️ ❗
-    - **[micromark-core-commonmark](https://github.com/micromark/micromark.git#main)** 2.0.3 — 19 mths ago: 2025-02-27 ⚠️ → latest: 2.0.4 — this month: 2026-09-26 ❗
-        - **[decode-named-character-reference](https://github.com/wooorm/decode-named-character-reference)** 1.2.0 — 15 mths ago: 2025-06-14 ⚠️ → latest: 1.3.0 — 8 mths ago: 2026-01-19 ⚠️ ❗
-        - **[micromark-factory-destination](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-            - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-factory-label](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-            - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-factory-space](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — this month: 2026-09-26 ❗
-        - **[micromark-factory-title](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-            - **[micromark-factory-space](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — this month: 2026-09-26 ❗
-            - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-factory-whitespace](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-util-chunked](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-util-classify-character](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-            - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-util-html-tag-name](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-util-normalize-identifier](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-util-resolve-all](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-util-subtokenize](https://github.com/micromark/micromark.git#main)** 2.1.0 — 19 mths ago: 2025-02-27 ⚠️
-    - **[micromark-factory-space](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — this month: 2026-09-26 ❗
-    - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-    - **[micromark-util-chunked](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-    - **[micromark-util-combine-extensions](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-util-chunked](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-    - **[micromark-util-decode-numeric-character-reference](https://github.com/micromark/micromark.git#main)** 2.0.2 — 22 mths ago: 2024-11-12 ⚠️
-    - **[micromark-util-edit-map](https://github.com/micromark/micromark.git#main)** 1.0.0 — this month: 2026-09-26
-    - **[micromark-util-encode](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-    - **[micromark-util-normalize-identifier](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-    - **[micromark-util-resolve-all](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-    - **[micromark-util-sanitize-uri](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-util-character](https://github.com/micromark/micromark.git#main)** 2.1.1 — 22 mths ago: 2024-11-12 ⚠️
-        - **[micromark-util-encode](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
-    - **[micromark-util-subtokenize](https://github.com/micromark/micromark.git#main)** 2.1.0 — 19 mths ago: 2025-02-27 ⚠️
-        - **[micromark-util-chunked](https://github.com/micromark/micromark.git#main)** 2.0.1 — 22 mths ago: 2024-11-12 ⚠️
+- **[@speed-highlight/core](https://github.com/speed-highlight/core)** 2.2.3 — this month: 2026-11-27
+- **[micromark-extension-directive](https://github.com/micromark/micromark-extension-directive)** 4.0.0 — 21 mths ago: 2025-02-27 ⚠️
+    - **[micromark-factory-space](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — 2 mths ago: 2026-09-26 ❗
+        - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+    - **[micromark-factory-whitespace](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-factory-space](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — 2 mths ago: 2026-09-26 ❗
+        - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+    - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+    - **[parse-entities](https://github.com/wooorm/parse-entities)** 4.0.2 — 23 mths ago: 2024-12-13 ⚠️
+        - **[character-entities-legacy](https://github.com/wooorm/character-entities-legacy)** 3.0.0 — 60 mths ago: 2021-10-29 ⚠️
+        - **[character-reference-invalid](https://github.com/wooorm/character-reference-invalid)** 2.0.1 — 61 mths ago: 2021-10-27 ⚠️
+        - **[decode-named-character-reference](https://github.com/wooorm/decode-named-character-reference)** 1.2.0 — 17 mths ago: 2025-06-14 ⚠️ → latest: 1.3.0 — 10 mths ago: 2026-01-19 ⚠️ ❗
+        - **[is-alphanumerical](https://github.com/wooorm/is-alphanumerical)** 2.0.1 — 60 mths ago: 2021-11-04 ⚠️
+            - **[is-alphabetical](https://github.com/wooorm/is-alphabetical)** 2.0.1 — 60 mths ago: 2021-11-04 ⚠️
+            - **[is-decimal](https://github.com/wooorm/is-decimal)** 2.0.1 — 60 mths ago: 2021-11-04 ⚠️
+        - **[is-decimal](https://github.com/wooorm/is-decimal)** 2.0.1 — 60 mths ago: 2021-11-04 ⚠️
+        - **[is-hexadecimal](https://github.com/wooorm/is-hexadecimal)** 2.0.1 — 60 mths ago: 2021-11-04 ⚠️
+- **[micromark-extension-gfm-table](https://github.com/micromark/micromark-extension-gfm-table)** 2.1.2 — 2 mths ago: 2026-09-11
+    - **[micromark-factory-space](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — 2 mths ago: 2026-09-26 ❗
+    - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+- **[micromark](https://github.com/micromark/micromark)** 4.0.3 — 2 mths ago: 2026-09-26
+    - **[decode-named-character-reference](https://github.com/wooorm/decode-named-character-reference)** 1.2.0 — 17 mths ago: 2025-06-14 ⚠️ → latest: 1.3.0 — 10 mths ago: 2026-01-19 ⚠️ ❗
+    - **[micromark-core-commonmark](https://github.com/micromark/micromark)** 2.0.3 — 21 mths ago: 2025-02-27 ⚠️ → latest: 2.0.4 — 2 mths ago: 2026-09-26 ❗
+        - **[decode-named-character-reference](https://github.com/wooorm/decode-named-character-reference)** 1.2.0 — 17 mths ago: 2025-06-14 ⚠️ → latest: 1.3.0 — 10 mths ago: 2026-01-19 ⚠️ ❗
+        - **[micromark-factory-destination](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+            - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-factory-label](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+            - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-factory-space](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — 2 mths ago: 2026-09-26 ❗
+        - **[micromark-factory-title](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+            - **[micromark-factory-space](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — 2 mths ago: 2026-09-26 ❗
+            - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-factory-whitespace](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-util-chunked](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-util-classify-character](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+            - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-util-html-tag-name](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-util-normalize-identifier](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-util-resolve-all](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-util-subtokenize](https://github.com/micromark/micromark)** 2.1.0 — 21 mths ago: 2025-02-27 ⚠️
+    - **[micromark-factory-space](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — 2 mths ago: 2026-09-26 ❗
+    - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+    - **[micromark-util-chunked](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+    - **[micromark-util-combine-extensions](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-util-chunked](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+    - **[micromark-util-decode-numeric-character-reference](https://github.com/micromark/micromark)** 2.0.2 — 24 mths ago: 2024-11-12 ⚠️
+    - **[micromark-util-edit-map](https://github.com/micromark/micromark)** 1.0.0 — 2 mths ago: 2026-09-26
+    - **[micromark-util-encode](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+    - **[micromark-util-normalize-identifier](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+    - **[micromark-util-resolve-all](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+    - **[micromark-util-sanitize-uri](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
+        - **[micromark-util-encode](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
+    - **[micromark-util-subtokenize](https://github.com/micromark/micromark)** 2.1.0 — 21 mths ago: 2025-02-27 ⚠️
+        - **[micromark-util-chunked](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️
 
 <!-- DEPENDENCY_LICENSES_END -->
 
@@ -176,195 +187,163 @@ This report is updated with each release, from the bundle the release builds, us
 
 _Note: Sonda's Vite reports currently exclude CSS files, since Vite does not generate source maps for CSS._
 
-| Chunk/Module/File                                                                    | Composition                                 |
-| :----------------------------------------------------------------------------------- | :------------------------------------------ |
-| **dist/dpuse-tool-micromark-markdown-parser.es.js**                                  | 75.1 kB · gzip 18.8 kB · 51.9% of the build |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-core-commonmark                                    | `████████░░░░░░░░░░░░` 42.2% · 31.7 kB      |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/html-flow.js                   | `▒░░░░░░░░░░░░░░░░░░░` 5.8% · 4.3 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/label-end.js                   | `▒░░░░░░░░░░░░░░░░░░░` 4.8% · 3.6 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/html-text.js                   | `▒░░░░░░░░░░░░░░░░░░░` 4.0% · 3.0 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/list.js                        | `▒░░░░░░░░░░░░░░░░░░░` 3.9% · 2.9 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/code-fenced.js                 | `▒░░░░░░░░░░░░░░░░░░░` 3.5% · 2.6 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/attention.js                   | `▒░░░░░░░░░░░░░░░░░░░` 3.2% · 2.4 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/code-text.js                   | `░░░░░░░░░░░░░░░░░░░░` 2.1% · 1.6 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/setext-underline.js            | `░░░░░░░░░░░░░░░░░░░░` 1.7% · 1.3 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/heading-atx.js                 | `░░░░░░░░░░░░░░░░░░░░` 1.7% · 1.3 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/definition.js                  | `░░░░░░░░░░░░░░░░░░░░` 1.7% · 1.3 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/autolink.js                    | `░░░░░░░░░░░░░░░░░░░░` 1.6% · 1.2 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/content.js                     | `░░░░░░░░░░░░░░░░░░░░` 1.4% · 1.0 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/character-reference.js         | `░░░░░░░░░░░░░░░░░░░░` 1.4% · 1.0 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/code-indented.js               | `░░░░░░░░░░░░░░░░░░░░` 1.3% · 1015 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ 8 smaller files                    | `▒░░░░░░░░░░░░░░░░░░░` 4.1% · 3.1 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark                                                    | `█████░░░░░░░░░░░░░░░` 25.3% · 19.0 kB      |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/compile.js                     | `▒▒░░░░░░░░░░░░░░░░░░` 10.7% · 8.0 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/create-tokenizer.js            | `▒░░░░░░░░░░░░░░░░░░░` 4.8% · 3.6 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/initialize/document.js         | `▒░░░░░░░░░░░░░░░░░░░` 3.6% · 2.7 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/initialize/text.js             | `░░░░░░░░░░░░░░░░░░░░` 2.5% · 1.9 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ 7 smaller files                    | `▒░░░░░░░░░░░░░░░░░░░` 3.8% · 2.8 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;src                                                          | `█░░░░░░░░░░░░░░░░░░░` 7.4% · 5.6 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ index.ts                           | `▒░░░░░░░░░░░░░░░░░░░` 4.9% · 3.7 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ formula.ts                         | `░░░░░░░░░░░░░░░░░░░░` 2.5% · 1.9 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-subtokenize                                   | `█░░░░░░░░░░░░░░░░░░░` 5.2% · 3.9 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ index.js                           | `▒░░░░░░░░░░░░░░░░░░░` 2.9% · 2.2 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/splice-buffer.js               | `░░░░░░░░░░░░░░░░░░░░` 2.3% · 1.7 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-factory-destination → index.js                     | `░░░░░░░░░░░░░░░░░░░░` 1.5% · 1.1 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-sanitize-uri → index.js                       | `░░░░░░░░░░░░░░░░░░░░` 1.1% · 840 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-edit-map → index.js                           | `░░░░░░░░░░░░░░░░░░░░` 1.0% · 803 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-factory-label → index.js                           | `░░░░░░░░░░░░░░░░░░░░` 1.0% · 773 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-factory-title → index.js                           | `░░░░░░░░░░░░░░░░░░░░` 0.9% · 726 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-combine-extensions → index.js                 | `░░░░░░░░░░░░░░░░░░░░` 0.9% · 690 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-html-tag-name → index.js                      | `░░░░░░░░░░░░░░░░░░░░` 0.6% · 442 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-chunked → index.js                            | `░░░░░░░░░░░░░░░░░░░░` 0.5% · 387 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-decode-numeric-character-reference → index.js | `░░░░░░░░░░░░░░░░░░░░` 0.3% · 269 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-resolve-all → index.js                        | `░░░░░░░░░░░░░░░░░░░░` 0.2% · 156 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-encode → index.js                             | `░░░░░░░░░░░░░░░░░░░░` 0.2% · 153 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-normalize-identifier → index.js               | `░░░░░░░░░░░░░░░░░░░░` 0.1% · 106 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-classify-character → index.js                 | `░░░░░░░░░░░░░░░░░░░░` 0.1% · 80 B          |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██░░░░░░░░░░░░░░░░░░` 11.4% · 8.6 kB       |
-| **dist/micromark-extension-directive-q9r1sYsN.js**                                   | 18.4 kB · gzip 5.0 kB · 12.7% of the build  |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-extension-directive                                | `█████████████░░░░░░░` 64.4% · 11.9 kB      |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/directive-container.js         | `▒▒▒░░░░░░░░░░░░░░░░░` 17.2% · 3.2 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/html.js                        | `▒▒▒░░░░░░░░░░░░░░░░░` 16.0% · 2.9 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/factory-attributes.js          | `▒▒░░░░░░░░░░░░░░░░░░` 12.4% · 2.3 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/directive-leaf.js              | `▒░░░░░░░░░░░░░░░░░░░` 6.2% · 1.1 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/directive-text.js              | `▒░░░░░░░░░░░░░░░░░░░` 6.1% · 1.1 kB        |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/factory-label.js               | `▒░░░░░░░░░░░░░░░░░░░` 4.5% · 842 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ 2 smaller files                    | `░░░░░░░░░░░░░░░░░░░░` 2.1% · 391 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;parse-entities → lib/index.js                                | `███░░░░░░░░░░░░░░░░░` 16.8% · 3.1 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;character-entities-legacy → index.js                         | `█░░░░░░░░░░░░░░░░░░░` 3.5% · 656 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;character-reference-invalid → index.js                       | `░░░░░░░░░░░░░░░░░░░░` 1.8% · 332 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;is-hexadecimal → index.js                                    | `░░░░░░░░░░░░░░░░░░░░` 0.8% · 142 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;is-alphabetical → index.js                                   | `░░░░░░░░░░░░░░░░░░░░` 0.6% · 120 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;is-decimal → index.js                                        | `░░░░░░░░░░░░░░░░░░░░` 0.5% · 97 B          |
-| &nbsp;&nbsp;&nbsp;&nbsp;is-alphanumerical → index.js                                 | `░░░░░░░░░░░░░░░░░░░░` 0.2% · 39 B          |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██░░░░░░░░░░░░░░░░░░` 11.4% · 2.1 kB       |
-| **dist/micromark-extension-gfm-table-DkJDFAXs.js**                                   | 9.7 kB · gzip 2.7 kB · 6.7% of the build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-extension-gfm-table                                | `█████████████████░░░` 87.3% · 8.5 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/syntax.js                      | `▒▒▒▒▒▒▒▒▒▒▒░░░░░░░░░` 57.3% · 5.6 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/html.js                        | `▒▒▒▒░░░░░░░░░░░░░░░░` 17.7% · 1.7 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/edit-map.js                    | `▒░░░░░░░░░░░░░░░░░░░` 7.2% · 717 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ lib/infer.js                       | `▒░░░░░░░░░░░░░░░░░░░` 5.1% · 505 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `███░░░░░░░░░░░░░░░░░` 12.7% · 1.2 kB       |
-| **dist/dist-BdH_EUdu.js**                                                            | 4.9 kB · gzip 1.9 kB · 3.4% of the build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/index.js                        | `██████████████████░░` 91.9% · 4.5 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██░░░░░░░░░░░░░░░░░░` 8.1% · 405 B         |
-| **dist/sql-DsYRlcMF.js**                                                             | 3.1 kB · gzip 1.8 kB · 2.2% of the build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/sql.js                | `███████████████████░` 95.3% · 3.0 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `█░░░░░░░░░░░░░░░░░░░` 4.7% · 150 B         |
-| **dist/leanpub-md-BMEaP6OR.js**                                                      | 2.8 kB · gzip 1.3 kB · 1.9% of the build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/leanpub-md.js         | `██████████████████░░` 90.9% · 2.5 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██░░░░░░░░░░░░░░░░░░` 9.1% · 259 B         |
-| **dist/md-DQ4L1VUm.js**                                                              | 2.3 kB · gzip 1.2 kB · 1.6% of the build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/md.js                 | `██████████████████░░` 91.2% · 2.1 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██░░░░░░░░░░░░░░░░░░` 8.8% · 203 B         |
-| **dist/html-DMgKiosp.js**                                                            | 2.1 kB · gzip 925 B · 1.5% of the build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/html.js               | `████████████████░░░░` 82.1% · 1.7 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████░░░░░░░░░░░░░░░░` 17.9% · 389 B        |
-| **dist/ts-DNwPH4R-.js**                                                              | 2.1 kB · gzip 1.0 kB · 1.5% of the build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/ts.js                 | `█████████████████░░░` 86.6% · 1.8 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `███░░░░░░░░░░░░░░░░░` 13.4% · 288 B        |
-| **dist/http-BAlZb4g1.js**                                                            | 1.9 kB · gzip 1.1 kB · 1.3% of the build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/http.js               | `██████████████████░░` 92.0% · 1.8 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██░░░░░░░░░░░░░░░░░░` 8.0% · 160 B         |
-| **dist/js-RUYE5mJC.js**                                                              | 1.9 kB · gzip 968 B · 1.3% of the build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/js.js                 | `█████████████████░░░` 85.7% · 1.6 kB       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `███░░░░░░░░░░░░░░░░░` 14.3% · 276 B        |
-| **dist/github-dark-CTHfNL12.js**                                                     | 1.7 kB · gzip 782 B · 1.2% of the build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████████████████████` 100.0% · 1.7 kB      |
-| **dist/github-light-OLdb5Tfn.js**                                                    | 1.7 kB · gzip 762 B · 1.1% of the build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████████████████████` 100.0% · 1.7 kB      |
-| **dist/languages-CUONw0-I.js**                                                       | 1.5 kB · gzip 689 B                         |
-| **dist/xml-CItgL9jR.js**                                                             | 1.2 kB · gzip 655 B · 0.8% of the build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/xml.js                | `███████████████░░░░░` 77.3% · 956 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `█████░░░░░░░░░░░░░░░` 22.7% · 280 B        |
-| **dist/docker-PIn81DgH.js**                                                          | 1.1 kB · gzip 652 B · 0.7% of the build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/docker.js             | `█████████████████░░░` 84.3% · 911 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `███░░░░░░░░░░░░░░░░░` 15.7% · 170 B        |
-| **dist/micromark-factory-space-Cq-2i9SZ.js**                                         | 1002 B · gzip 505 B · 0.7% of the build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-character → index.js                          | `██████████░░░░░░░░░░` 51.3% · 514 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-factory-space → index.js                           | `████░░░░░░░░░░░░░░░░` 21.5% · 215 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `█████░░░░░░░░░░░░░░░` 27.2% · 273 B        |
-| **dist/py-ChyNH1Ow.js**                                                              | 932 B · gzip 507 B · 0.6% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/py.js                 | `████████████████░░░░` 80.5% · 750 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████░░░░░░░░░░░░░░░░` 19.5% · 182 B        |
-| **dist/bash-DBdZzU-Z.js**                                                            | 916 B · gzip 519 B · 0.6% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/bash.js               | `████████████████░░░░` 82.3% · 754 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████░░░░░░░░░░░░░░░░` 17.7% · 162 B        |
-| **dist/c-Du-5HtYA.js**                                                               | 909 B · gzip 522 B · 0.6% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/c.js                  | `████████████████░░░░` 80.7% · 734 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████░░░░░░░░░░░░░░░░` 19.3% · 175 B        |
-| **dist/css-zcoqwlxa.js**                                                             | 901 B · gzip 431 B · 0.6% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/css.js                | `████████████████░░░░` 78.5% · 707 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████░░░░░░░░░░░░░░░░` 21.5% · 194 B        |
-| **dist/java-iDtrcWRK.js**                                                            | 883 B · gzip 536 B · 0.6% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/java.js               | `█████████████████░░░` 83.5% · 737 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `███░░░░░░░░░░░░░░░░░` 16.5% · 146 B        |
-| **dist/rs-B4sYrwTu.js**                                                              | 788 B · gzip 493 B · 0.5% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/rs.js                 | `████████████████░░░░` 81.7% · 644 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████░░░░░░░░░░░░░░░░` 18.3% · 144 B        |
-| **dist/micromark-factory-whitespace-DvA2Lja\_.js**                                   | 671 B · gzip 419 B · 0.5% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;micromark-factory-whitespace → index.js                      | `██████░░░░░░░░░░░░░░` 30.1% · 202 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;decode-named-character-reference → index.dom.js              | `██████░░░░░░░░░░░░░░` 29.2% · 196 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████████░░░░░░░░░░░░` 40.7% · 273 B        |
-| **dist/go-X8dsnhRi.js**                                                              | 656 B · gzip 408 B · 0.4% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/go.js                 | `████████████████░░░░` 78.0% · 512 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████░░░░░░░░░░░░░░░░` 22.0% · 144 B        |
-| **dist/jsdoc-C7d4L3dP.js**                                                           | 632 B · gzip 348 B · 0.4% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/jsdoc.js              | `█████████████░░░░░░░` 64.4% · 407 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `███████░░░░░░░░░░░░░` 35.6% · 225 B        |
-| **dist/pl-D-icLzBp.js**                                                              | 607 B · gzip 407 B · 0.4% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/pl.js                 | `███████████████░░░░░` 77.4% · 470 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `█████░░░░░░░░░░░░░░░` 22.6% · 137 B        |
-| **dist/lua-DChoWFAU.js**                                                             | 535 B · gzip 352 B · 0.4% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/lua.js                | `███████████████░░░░░` 74.0% · 396 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `█████░░░░░░░░░░░░░░░` 26.0% · 139 B        |
-| **dist/toml-Dyf4QHlN.js**                                                            | 533 B · gzip 314 B · 0.4% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/toml.js               | `██████████████░░░░░░` 71.5% · 381 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██████░░░░░░░░░░░░░░` 28.5% · 152 B        |
-| **dist/git-ByN02Eg5.js**                                                             | 497 B · gzip 285 B · 0.3% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/git.js                | `██████████████░░░░░░` 69.8% · 347 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██████░░░░░░░░░░░░░░` 30.2% · 150 B        |
-| **dist/make-6dP4GZxe.js**                                                            | 496 B · gzip 302 B · 0.3% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/make.js               | `██████████████░░░░░░` 69.4% · 344 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██████░░░░░░░░░░░░░░` 30.6% · 152 B        |
-| **dist/log-C89tvDiU.js**                                                             | 482 B · gzip 298 B · 0.3% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/log.js                | `██████████████░░░░░░` 71.6% · 345 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██████░░░░░░░░░░░░░░` 28.4% · 137 B        |
-| **dist/yaml-B6q2zAjl.js**                                                            | 468 B · gzip 292 B · 0.3% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/yaml.js               | `██████████████░░░░░░` 68.8% · 322 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██████░░░░░░░░░░░░░░` 31.2% · 146 B        |
-| **dist/asm-BlBFo9kg.js**                                                             | 458 B · gzip 279 B · 0.3% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/asm.js                | `██████████████░░░░░░` 67.9% · 311 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `██████░░░░░░░░░░░░░░` 32.1% · 147 B        |
-| **dist/uri-837VxUwj.js**                                                             | 409 B · gzip 251 B · 0.3% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/uri.js                | `█████████████░░░░░░░` 65.0% · 266 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `███████░░░░░░░░░░░░░` 35.0% · 143 B        |
-| **dist/todo-CGLS57ju.js**                                                            | 397 B · gzip 266 B · 0.3% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/todo.js               | `████████████░░░░░░░░` 62.5% · 248 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████████░░░░░░░░░░░░` 37.5% · 149 B        |
-| **dist/regex--5bDGxnZ.js**                                                           | 396 B · gzip 265 B · 0.3% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/regex.js              | `████████████░░░░░░░░` 61.4% · 243 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████████░░░░░░░░░░░░` 38.6% · 153 B        |
-| **dist/ini-BRzSgkFu.js**                                                             | 358 B · gzip 236 B · 0.2% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/ini.js                | `████████████░░░░░░░░` 61.7% · 221 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████████░░░░░░░░░░░░` 38.3% · 137 B        |
-| **dist/json-B1YjY9ed.js**                                                            | 341 B · gzip 251 B · 0.2% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/json.js               | `█████████████░░░░░░░` 63.0% · 215 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `███████░░░░░░░░░░░░░` 37.0% · 126 B        |
-| **dist/diff-XVkHtLNu.js**                                                            | 319 B · gzip 216 B · 0.2% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/diff.js               | `████████████░░░░░░░░` 59.2% · 189 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████████░░░░░░░░░░░░` 40.8% · 130 B        |
-| **dist/bf-DyrOHY0l.js**                                                              | 305 B · gzip 214 B · 0.2% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/bf.js                 | `███████████░░░░░░░░░` 57.4% · 175 B        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `█████████░░░░░░░░░░░` 42.6% · 130 B        |
-| **dist/csv-CEW8W5c\_.js**                                                            | 173 B · gzip 162 B · 0.1% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/csv.js                | `████████░░░░░░░░░░░░` 38.2% · 66 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `████████████░░░░░░░░` 61.8% · 107 B        |
-| **dist/plain-CKkAWdMi.js**                                                           | 142 B · gzip 140 B · 0.1% of the build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/plain.js              | `█████░░░░░░░░░░░░░░░` 24.6% · 35 B         |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                          | `███████████████░░░░░` 75.4% · 107 B        |
+| Chunk/Module/File                                                                                                                 | Composition                                                                                   |
+| :-------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------- |
+| **All 43 files**                                                                                                                  | 144.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;48.6&nbsp;kB                                              |
+| **dist/dpuse-tool-micromark-markdown-parser.es.js**                                                                               | 74.0&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;18.7&nbsp;kB&nbsp;·&nbsp;51.2%&nbsp;of&nbsp;the&nbsp;build |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-core-commonmark → lib/html-flow.js + 21 more                                                    | `█████████░░░░░░░░░░░`&nbsp;42.8%&nbsp;·&nbsp;31.7&nbsp;kB                                    |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark → lib/compile.js + 10 more                                                                      | `█████░░░░░░░░░░░░░░░`&nbsp;25.5%&nbsp;·&nbsp;18.9&nbsp;kB                                    |
+| &nbsp;&nbsp;&nbsp;&nbsp;src → index.ts + 1 more                                                                                   | `██░░░░░░░░░░░░░░░░░░`&nbsp;7.5%&nbsp;·&nbsp;5.6&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-subtokenize → index.js + 1 more                                                            | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.2%&nbsp;·&nbsp;3.9&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-factory-destination → index.js                                                                  | `░░░░░░░░░░░░░░░░░░░░`&nbsp;1.5%&nbsp;·&nbsp;1.1&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-sanitize-uri → index.js                                                                    | `░░░░░░░░░░░░░░░░░░░░`&nbsp;1.1%&nbsp;·&nbsp;840&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-edit-map → index.js                                                                        | `░░░░░░░░░░░░░░░░░░░░`&nbsp;1.1%&nbsp;·&nbsp;803&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-factory-label → index.js                                                                        | `░░░░░░░░░░░░░░░░░░░░`&nbsp;1.0%&nbsp;·&nbsp;773&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-factory-title → index.js                                                                        | `░░░░░░░░░░░░░░░░░░░░`&nbsp;1.0%&nbsp;·&nbsp;726&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-combine-extensions → index.js                                                              | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.9%&nbsp;·&nbsp;690&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-html-tag-name → index.js                                                                   | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.6%&nbsp;·&nbsp;442&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-chunked → index.js                                                                         | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.5%&nbsp;·&nbsp;387&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-decode-numeric-character-reference → <abbr title="index.js">…s</abbr>                      | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.4%&nbsp;·&nbsp;269&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-resolve-all → index.js                                                                     | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.2%&nbsp;·&nbsp;156&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-encode → index.js                                                                          | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.2%&nbsp;·&nbsp;153&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-normalize-identifier → index.js                                                            | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.1%&nbsp;·&nbsp;106&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-classify-character → index.js                                                              | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.1%&nbsp;·&nbsp;80&nbsp;B                                        |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.3%&nbsp;·&nbsp;7.6&nbsp;kB                                     |
+| **dist/micromark-extension-directive-BUc6O6Ix.js**                                                                                | 18.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;5.0&nbsp;kB&nbsp;·&nbsp;12.6%&nbsp;of&nbsp;the&nbsp;build  |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-extension-directive → <abbr title="lib/directive-container.js">…ve-container.js</abbr> + 7 more | `█████████████░░░░░░░`&nbsp;65.4%&nbsp;·&nbsp;11.9&nbsp;kB                                    |
+| &nbsp;&nbsp;&nbsp;&nbsp;parse-entities → lib/index.js                                                                             | `███░░░░░░░░░░░░░░░░░`&nbsp;17.1%&nbsp;·&nbsp;3.1&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;character-entities-legacy → index.js                                                                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3.5%&nbsp;·&nbsp;656&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;character-reference-invalid → index.js                                                                    | `░░░░░░░░░░░░░░░░░░░░`&nbsp;1.8%&nbsp;·&nbsp;332&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;is-hexadecimal → index.js                                                                                 | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.8%&nbsp;·&nbsp;142&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;is-alphabetical → index.js                                                                                | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.6%&nbsp;·&nbsp;120&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;is-decimal → index.js                                                                                     | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.5%&nbsp;·&nbsp;97&nbsp;B                                        |
+| &nbsp;&nbsp;&nbsp;&nbsp;is-alphanumerical → index.js                                                                              | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.2%&nbsp;·&nbsp;39&nbsp;B                                        |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.1%&nbsp;·&nbsp;1.8&nbsp;kB                                     |
+| **dist/micromark-extension-gfm-table-CEkUbZPg.js**                                                                                | 9.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.7&nbsp;kB&nbsp;·&nbsp;6.7%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-extension-gfm-table → lib/syntax.js + 3 more                                                    | `██████████████████░░`&nbsp;88.0%&nbsp;·&nbsp;8.5&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██░░░░░░░░░░░░░░░░░░`&nbsp;12.0%&nbsp;·&nbsp;1.2&nbsp;kB                                     |
+| **dist/dist-CKz4NGMh.js**                                                                                                         | 4.8&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.9&nbsp;kB&nbsp;·&nbsp;3.4%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/index.js                                                                     | `██████████████████░░`&nbsp;92.2%&nbsp;·&nbsp;4.5&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██░░░░░░░░░░░░░░░░░░`&nbsp;7.8%&nbsp;·&nbsp;385&nbsp;B                                       |
+| **dist/sql-BKm1QM81.js**                                                                                                          | 3.1&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.7&nbsp;kB&nbsp;·&nbsp;2.2%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/sql.js                                                             | `███████████████████░`&nbsp;95.9%&nbsp;·&nbsp;3.0&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4.1%&nbsp;·&nbsp;130&nbsp;B                                       |
+| **dist/leanpub-md-BYiPpDE3.js**                                                                                                   | 2.8&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.3&nbsp;kB&nbsp;·&nbsp;1.9%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → <abbr title="dist/languages/leanpub-md.js">…languages/leanpub-md.js</abbr>        | `██████████████████░░`&nbsp;91.6%&nbsp;·&nbsp;2.5&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.4%&nbsp;·&nbsp;239&nbsp;B                                       |
+| **dist/html-Y5TKY4JH.js**                                                                                                         | 2.3&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;953&nbsp;B&nbsp;·&nbsp;1.6%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/html.js                                                            | `█████████████████░░░`&nbsp;83.6%&nbsp;·&nbsp;1.9&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███░░░░░░░░░░░░░░░░░`&nbsp;16.4%&nbsp;·&nbsp;379&nbsp;B                                      |
+| **dist/md-DqtGCSF-.js**                                                                                                           | 2.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.2&nbsp;kB&nbsp;·&nbsp;1.5%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/md.js                                                              | `██████████████████░░`&nbsp;92.0%&nbsp;·&nbsp;2.1&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.0%&nbsp;·&nbsp;183&nbsp;B                                       |
+| **dist/ts-Cu1EE1vE.js**                                                                                                           | 2.1&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.0&nbsp;kB&nbsp;·&nbsp;1.4%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/ts.js                                                              | `█████████████████░░░`&nbsp;87.4%&nbsp;·&nbsp;1.8&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███░░░░░░░░░░░░░░░░░`&nbsp;12.6%&nbsp;·&nbsp;268&nbsp;B                                      |
+| **dist/http-BOikkMuU.js**                                                                                                         | 1.9&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.1&nbsp;kB&nbsp;·&nbsp;1.3%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/http.js                                                            | `███████████████████░`&nbsp;92.9%&nbsp;·&nbsp;1.8&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `█░░░░░░░░░░░░░░░░░░░`&nbsp;7.1%&nbsp;·&nbsp;140&nbsp;B                                       |
+| **dist/js-ncYISqw\_.js**                                                                                                          | 1.9&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;954&nbsp;B&nbsp;·&nbsp;1.3%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/js.js                                                              | `█████████████████░░░`&nbsp;86.6%&nbsp;·&nbsp;1.6&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███░░░░░░░░░░░░░░░░░`&nbsp;13.4%&nbsp;·&nbsp;256&nbsp;B                                      |
+| **dist/github-dark-DnTm4Fxe.js**                                                                                                  | 1.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;768&nbsp;B&nbsp;·&nbsp;1.2%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `████████████████████`&nbsp;100.0%&nbsp;·&nbsp;1.7&nbsp;kB                                    |
+| **dist/github-light-Btyh8v2R.js**                                                                                                 | 1.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;741&nbsp;B&nbsp;·&nbsp;1.1%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `████████████████████`&nbsp;100.0%&nbsp;·&nbsp;1.6&nbsp;kB                                    |
+| **dist/languages-DGFg_hid.js**                                                                                                    | 1.5&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;682&nbsp;B&nbsp;·&nbsp;1.1%&nbsp;of&nbsp;the&nbsp;build     |
+| **dist/xml-Ck5EQeOJ.js**                                                                                                          | 1.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;663&nbsp;B&nbsp;·&nbsp;0.8%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/xml.js                                                             | `████████████████░░░░`&nbsp;77.8%&nbsp;·&nbsp;973&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `████░░░░░░░░░░░░░░░░`&nbsp;22.2%&nbsp;·&nbsp;277&nbsp;B                                      |
+| **dist/docker-CaGXOBf8.js**                                                                                                       | 1.1&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;640&nbsp;B&nbsp;·&nbsp;0.7%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/docker.js                                                          | `█████████████████░░░`&nbsp;85.7%&nbsp;·&nbsp;937&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███░░░░░░░░░░░░░░░░░`&nbsp;14.3%&nbsp;·&nbsp;156&nbsp;B                                      |
+| **dist/py-DTQrUYnT.js**                                                                                                           | 965&nbsp;B&nbsp;·&nbsp;gzip&nbsp;512&nbsp;B&nbsp;·&nbsp;0.7%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/py.js                                                              | `████████████████░░░░`&nbsp;82.4%&nbsp;·&nbsp;795&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `████░░░░░░░░░░░░░░░░`&nbsp;17.6%&nbsp;·&nbsp;170&nbsp;B                                      |
+| **dist/micromark-factory-space-DcuWtNLJ.js**                                                                                      | 959&nbsp;B&nbsp;·&nbsp;gzip&nbsp;490&nbsp;B&nbsp;·&nbsp;0.6%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-util-character → index.js                                                                       | `███████████░░░░░░░░░`&nbsp;53.6%&nbsp;·&nbsp;514&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-factory-space → index.js                                                                        | `████░░░░░░░░░░░░░░░░`&nbsp;22.1%&nbsp;·&nbsp;212&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `█████░░░░░░░░░░░░░░░`&nbsp;24.3%&nbsp;·&nbsp;233&nbsp;B                                      |
+| **dist/bash-uEwwvUf7.js**                                                                                                         | 928&nbsp;B&nbsp;·&nbsp;gzip&nbsp;507&nbsp;B&nbsp;·&nbsp;0.6%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/bash.js                                                            | `█████████████████░░░`&nbsp;84.1%&nbsp;·&nbsp;780&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███░░░░░░░░░░░░░░░░░`&nbsp;15.9%&nbsp;·&nbsp;148&nbsp;B                                      |
+| **dist/c-2Vx-7NUu.js**                                                                                                            | 889&nbsp;B&nbsp;·&nbsp;gzip&nbsp;510&nbsp;B&nbsp;·&nbsp;0.6%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/c.js                                                               | `█████████████████░░░`&nbsp;82.6%&nbsp;·&nbsp;734&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███░░░░░░░░░░░░░░░░░`&nbsp;17.4%&nbsp;·&nbsp;155&nbsp;B                                      |
+| **dist/css-CnI45guZ.js**                                                                                                          | 881&nbsp;B&nbsp;·&nbsp;gzip&nbsp;419&nbsp;B&nbsp;·&nbsp;0.6%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/css.js                                                             | `████████████████░░░░`&nbsp;80.2%&nbsp;·&nbsp;707&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `████░░░░░░░░░░░░░░░░`&nbsp;19.8%&nbsp;·&nbsp;174&nbsp;B                                      |
+| **dist/java-CJ3XlR0p.js**                                                                                                         | 863&nbsp;B&nbsp;·&nbsp;gzip&nbsp;523&nbsp;B&nbsp;·&nbsp;0.6%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/java.js                                                            | `█████████████████░░░`&nbsp;85.4%&nbsp;·&nbsp;737&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███░░░░░░░░░░░░░░░░░`&nbsp;14.6%&nbsp;·&nbsp;126&nbsp;B                                      |
+| **dist/rs-DXisyNTX.js**                                                                                                           | 768&nbsp;B&nbsp;·&nbsp;gzip&nbsp;482&nbsp;B&nbsp;·&nbsp;0.5%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/rs.js                                                              | `█████████████████░░░`&nbsp;83.9%&nbsp;·&nbsp;644&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███░░░░░░░░░░░░░░░░░`&nbsp;16.1%&nbsp;·&nbsp;124&nbsp;B                                      |
+| **dist/go-Dlitleeu.js**                                                                                                           | 636&nbsp;B&nbsp;·&nbsp;gzip&nbsp;395&nbsp;B&nbsp;·&nbsp;0.4%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/go.js                                                              | `████████████████░░░░`&nbsp;80.5%&nbsp;·&nbsp;512&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `████░░░░░░░░░░░░░░░░`&nbsp;19.5%&nbsp;·&nbsp;124&nbsp;B                                      |
+| **dist/micromark-factory-whitespace-DQddvlEi.js**                                                                                 | 631&nbsp;B&nbsp;·&nbsp;gzip&nbsp;406&nbsp;B&nbsp;·&nbsp;0.4%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;micromark-factory-whitespace → index.js                                                                   | `██████░░░░░░░░░░░░░░`&nbsp;32.0%&nbsp;·&nbsp;202&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;decode-named-character-reference → index.dom.js                                                           | `██████░░░░░░░░░░░░░░`&nbsp;31.1%&nbsp;·&nbsp;196&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███████░░░░░░░░░░░░░`&nbsp;36.9%&nbsp;·&nbsp;233&nbsp;B                                      |
+| **dist/jsdoc-Dxsg_e99.js**                                                                                                        | 612&nbsp;B&nbsp;·&nbsp;gzip&nbsp;334&nbsp;B&nbsp;·&nbsp;0.4%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/jsdoc.js                                                           | `█████████████░░░░░░░`&nbsp;66.5%&nbsp;·&nbsp;407&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███████░░░░░░░░░░░░░`&nbsp;33.5%&nbsp;·&nbsp;205&nbsp;B                                      |
+| **dist/pl-Di6YUPZ1.js**                                                                                                           | 587&nbsp;B&nbsp;·&nbsp;gzip&nbsp;394&nbsp;B&nbsp;·&nbsp;0.4%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/pl.js                                                              | `████████████████░░░░`&nbsp;80.1%&nbsp;·&nbsp;470&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `████░░░░░░░░░░░░░░░░`&nbsp;19.9%&nbsp;·&nbsp;117&nbsp;B                                      |
+| **dist/lua-DqC6XE_F.js**                                                                                                          | 515&nbsp;B&nbsp;·&nbsp;gzip&nbsp;340&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/lua.js                                                             | `███████████████░░░░░`&nbsp;76.9%&nbsp;·&nbsp;396&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `█████░░░░░░░░░░░░░░░`&nbsp;23.1%&nbsp;·&nbsp;119&nbsp;B                                      |
+| **dist/toml-BSJvrjed.js**                                                                                                         | 513&nbsp;B&nbsp;·&nbsp;gzip&nbsp;302&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/toml.js                                                            | `███████████████░░░░░`&nbsp;74.3%&nbsp;·&nbsp;381&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `█████░░░░░░░░░░░░░░░`&nbsp;25.7%&nbsp;·&nbsp;132&nbsp;B                                      |
+| **dist/git-DvBKvYpk.js**                                                                                                          | 477&nbsp;B&nbsp;·&nbsp;gzip&nbsp;273&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/git.js                                                             | `███████████████░░░░░`&nbsp;72.7%&nbsp;·&nbsp;347&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `█████░░░░░░░░░░░░░░░`&nbsp;27.3%&nbsp;·&nbsp;130&nbsp;B                                      |
+| **dist/make--sL8I6x8.js**                                                                                                         | 476&nbsp;B&nbsp;·&nbsp;gzip&nbsp;290&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/make.js                                                            | `██████████████░░░░░░`&nbsp;72.3%&nbsp;·&nbsp;344&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██████░░░░░░░░░░░░░░`&nbsp;27.7%&nbsp;·&nbsp;132&nbsp;B                                      |
+| **dist/log-CVW3cEEd.js**                                                                                                          | 462&nbsp;B&nbsp;·&nbsp;gzip&nbsp;286&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/log.js                                                             | `███████████████░░░░░`&nbsp;74.7%&nbsp;·&nbsp;345&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `█████░░░░░░░░░░░░░░░`&nbsp;25.3%&nbsp;·&nbsp;117&nbsp;B                                      |
+| **dist/yaml-CwOplpNv.js**                                                                                                         | 448&nbsp;B&nbsp;·&nbsp;gzip&nbsp;279&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/yaml.js                                                            | `██████████████░░░░░░`&nbsp;71.9%&nbsp;·&nbsp;322&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██████░░░░░░░░░░░░░░`&nbsp;28.1%&nbsp;·&nbsp;126&nbsp;B                                      |
+| **dist/asm-BZCKuEhA.js**                                                                                                          | 438&nbsp;B&nbsp;·&nbsp;gzip&nbsp;266&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/asm.js                                                             | `██████████████░░░░░░`&nbsp;71.0%&nbsp;·&nbsp;311&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██████░░░░░░░░░░░░░░`&nbsp;29.0%&nbsp;·&nbsp;127&nbsp;B                                      |
+| **dist/uri-BjFtaw-4.js**                                                                                                          | 389&nbsp;B&nbsp;·&nbsp;gzip&nbsp;239&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/uri.js                                                             | `██████████████░░░░░░`&nbsp;68.4%&nbsp;·&nbsp;266&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██████░░░░░░░░░░░░░░`&nbsp;31.6%&nbsp;·&nbsp;123&nbsp;B                                      |
+| **dist/todo-hznppggB.js**                                                                                                         | 377&nbsp;B&nbsp;·&nbsp;gzip&nbsp;256&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/todo.js                                                            | `█████████████░░░░░░░`&nbsp;65.8%&nbsp;·&nbsp;248&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███████░░░░░░░░░░░░░`&nbsp;34.2%&nbsp;·&nbsp;129&nbsp;B                                      |
+| **dist/regex-CSwR4EBE.js**                                                                                                        | 376&nbsp;B&nbsp;·&nbsp;gzip&nbsp;252&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/regex.js                                                           | `█████████████░░░░░░░`&nbsp;64.6%&nbsp;·&nbsp;243&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███████░░░░░░░░░░░░░`&nbsp;35.4%&nbsp;·&nbsp;133&nbsp;B                                      |
+| **dist/ini-Cxymntwe.js**                                                                                                          | 338&nbsp;B&nbsp;·&nbsp;gzip&nbsp;223&nbsp;B&nbsp;·&nbsp;0.2%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/ini.js                                                             | `█████████████░░░░░░░`&nbsp;65.4%&nbsp;·&nbsp;221&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███████░░░░░░░░░░░░░`&nbsp;34.6%&nbsp;·&nbsp;117&nbsp;B                                      |
+| **dist/json-ByflsNNO.js**                                                                                                         | 321&nbsp;B&nbsp;·&nbsp;gzip&nbsp;237&nbsp;B&nbsp;·&nbsp;0.2%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/json.js                                                            | `█████████████░░░░░░░`&nbsp;67.0%&nbsp;·&nbsp;215&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███████░░░░░░░░░░░░░`&nbsp;33.0%&nbsp;·&nbsp;106&nbsp;B                                      |
+| **dist/diff-D-uBnrEq.js**                                                                                                         | 299&nbsp;B&nbsp;·&nbsp;gzip&nbsp;202&nbsp;B&nbsp;·&nbsp;0.2%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/diff.js                                                            | `█████████████░░░░░░░`&nbsp;63.2%&nbsp;·&nbsp;189&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███████░░░░░░░░░░░░░`&nbsp;36.8%&nbsp;·&nbsp;110&nbsp;B                                      |
+| **dist/bf-CihwUlpP.js**                                                                                                           | 285&nbsp;B&nbsp;·&nbsp;gzip&nbsp;198&nbsp;B&nbsp;·&nbsp;0.2%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/bf.js                                                              | `████████████░░░░░░░░`&nbsp;61.4%&nbsp;·&nbsp;175&nbsp;B                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `████████░░░░░░░░░░░░`&nbsp;38.6%&nbsp;·&nbsp;110&nbsp;B                                      |
+| **dist/csv-BfIfaf5n.js**                                                                                                          | 153&nbsp;B&nbsp;·&nbsp;gzip&nbsp;149&nbsp;B&nbsp;·&nbsp;0.1%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/csv.js                                                             | `█████████░░░░░░░░░░░`&nbsp;43.1%&nbsp;·&nbsp;66&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `███████████░░░░░░░░░`&nbsp;56.9%&nbsp;·&nbsp;87&nbsp;B                                       |
+| **dist/plain-DaA_Cnaz.js**                                                                                                        | 122&nbsp;B&nbsp;·&nbsp;gzip&nbsp;127&nbsp;B&nbsp;·&nbsp;0.1%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;@speed-highlight/core → dist/languages/plain.js                                                           | `██████░░░░░░░░░░░░░░`&nbsp;28.7%&nbsp;·&nbsp;35&nbsp;B                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                       | `██████████████░░░░░░`&nbsp;71.3%&nbsp;·&nbsp;87&nbsp;B                                       |
 
-Bars show each row's share of its output file. ↳ rows are part of the row above.
+Bars show each row's share of its output file.
+
+- n more = the row also holds n more files from the same package or folder, each no larger than the one named. A package can appear under several output files, each holding different files, never the same file twice.
 
 (bundler output, whitespace & JSON) = bytes Sonda can't trace to a source file: whitespace (indentation and line breaks), code the bundler generates (region comments, the combined import/export lines, its small runtime helper and wrappers), and imported JSON such as `config.json`, which the bundler doesn't map. The JSON and the generated code are real bytes that ship; the whitespace mostly disappears once compressed.
 
@@ -382,31 +361,31 @@ This section is updated each time `npm run document` is run. Settings come from 
 | :------------------- | :----- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Unit tests           | ✅ On  | [Vitest](https://vitest.dev) runs the unit tests. Part of the [CI workflow](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/ci.yml) on every push and pull request to `main`. |
 | Property-based tests | ❌ Off | [fast-check](https://fast-check.dev) runs many random inputs per test to find edge cases, alongside the unit tests.                                                                                           |
+| Test coverage        | ✅ On  | [Vitest's V8 coverage](https://vitest.dev/guide/coverage) measures the share of source lines the unit tests run.                                                                                              |
 
 ### Code Quality
 
-| Check         | Status | What it does                                                                                                                                                                                                                            |
-| :------------ | :----- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Code analysis | ❌ Off | [SonarCloud](https://sonarcloud.io) checks every push for bugs, code smells and vulnerabilities.                                                                                                                                        |
-| Linting       | ✅ On  | [ESLint](https://eslint.org) checks the code for errors and style problems. Part of the [CI workflow](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/ci.yml) on every push and pull request to `main`. |
+| Check         | Status | What it does                                                                                                                                                                                                                                                                                                                          |
+| :------------ | :----- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Linting       | ✅ On  | [ESLint](https://eslint.org) checks the code for errors and style problems, and the [TypeScript](https://www.typescriptlang.org/) compiler type-checks the whole project. Part of the [CI workflow](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/ci.yml) on every push and pull request to `main`. |
+| Code analysis | ❌ Off | [SonarCloud](https://sonarcloud.io) checks every push for bugs, code smells and vulnerabilities.                                                                                                                                                                                                                                      |
 
 ### Security Analysis
 
-| Check           | Status | What it does                                                                                                                                                                                                                                                                                                                                                                                                       |
-| :-------------- | :----- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Push protection | ✅ On  | [GitHub push protection](https://docs.github.com/en/code-security/secret-scanning/push-protection-for-repositories-and-organizations) blocks pushes that contain credentials.                                                                                                                                                                                                                                      |
-| Static analysis | ✅ On  | [![CodeQL](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/codeql.yml/badge.svg)](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/security/code-scanning) [CodeQL](https://codeql.github.com) scans GitHub Actions and JavaScript/TypeScript for security vulnerabilities, using the extended security queries, on every push and pull request to `main` and weekly. |
-| Secret scanning | ✅ On  | [GitHub secret scanning](https://docs.github.com/en/code-security/secret-scanning) detects credentials, such as API keys and tokens, committed to the repository.                                                                                                                                                                                                                                                  |
+| Check           | Status | What it does                                                                                                                                                                                                      |
+| :-------------- | :----- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Push protection | ✅ On  | [GitHub push protection](https://docs.github.com/en/code-security/secret-scanning/push-protection-for-repositories-and-organizations) blocks pushes that contain credentials.                                     |
+| Static analysis | ✅ On  | [GitHub CodeQL](https://codeql.github.com) scans GitHub Actions and JavaScript/TypeScript for security vulnerabilities, using the extended security queries, on every push and pull request to `main` and weekly. |
+| Secret scanning | ✅ On  | [GitHub secret scanning](https://docs.github.com/en/code-security/secret-scanning) detects credentials, such as API keys and tokens, committed to the repository.                                                 |
 
 ### Dependencies
 
 | Check               | Status | What it does                                                                                                                                                                                                                                                                                                                                |
 | :------------------ | :----- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Vulnerability audit | ✅ On  | [npm audit](https://docs.npmjs.com/cli/commands/npm-audit) fails when a shipped dependency has any known vulnerability, or a development dependency has a high or critical one. Part of the [CI workflow](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/ci.yml) on every push and pull request to `main`. |
-| Supply chain risk   | ✅ On  | [Socket](https://socket.dev) flags malicious packages, typosquatting and suspicious behaviour that may not yet have a CVE.                                                                                                                                                                                                                  |
-| Security alerts     | ✅ On  | [Dependabot](https://docs.github.com/en/code-security/dependabot) alerts when a dependency has a known vulnerability, using the GitHub Advisory Database.                                                                                                                                                                                   |
-| Security updates    | ❌ Off | [Dependabot](https://docs.github.com/en/code-security/dependabot) opens pull requests that update vulnerable dependencies. These are handled manually.                                                                                                                                                                                      |
-| Version updates     | ❌ Off | [Dependabot](https://docs.github.com/en/code-security/dependabot) opens pull requests for new dependency versions. These are handled manually.                                                                                                                                                                                              |
+| Supply chain risk   | ✅ On  | [Socket.dev](https://socket.dev) flags malicious packages, typosquatting and suspicious behaviour that may not yet have a CVE.                                                                                                                                                                                                              |
+| Security alerts     | ✅ On  | [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) alerts when a dependency has a known vulnerability, using the GitHub Advisory Database.                                                                                                                                                                            |
+| Dependency updates  | ❌ Off | [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) can open pull requests for new and vulnerable dependency versions. Dependencies are updated by hand with `npm run check` instead.                                                                                                                                  |
 
 ### OpenSSF 🚧
 
@@ -424,7 +403,7 @@ Please do not open public GitHub issues for security vulnerabilities. Use [GitHu
 
 ## Contributing
 
-This repository is maintained solely by its owner and does not, at present, accept external contributions into the canonical repo. Its source is published openly under the MIT License — every DPUse project is fully open source except DPUse Engine, which remains closed and proprietary.
+This repository is maintained solely by its owner and does not, at present, accept external contributions.
 
 For security vulnerabilities, see [Reporting Vulnerabilities](#reporting-vulnerabilities). For bugs, inconsistencies, or other feedback, [open a GitHub issue](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/issues) — feedback is read, but responses and fixes are at the maintainer's discretion.
 

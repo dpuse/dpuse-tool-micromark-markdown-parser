@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-10-06T12:15:54.399Z",
+    "generatedAt": "2026-11-28T12:03:00.457Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -21,8 +21,8 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 8782,
-      "gzip": 804,
+      "uncompressed": 7792,
+      "gzip": 821,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -31,190 +31,160 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 147,
-      "gzip": 106,
+      "uncompressed": 127,
+      "gzip": 92,
       "brotli": 0,
-      "parent": "dist/asm-BlBFo9kg.js"
+      "parent": "dist/asm-BZCKuEhA.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 162,
-      "gzip": 111,
+      "uncompressed": 148,
+      "gzip": 97,
       "brotli": 0,
-      "parent": "dist/bash-DBdZzU-Z.js"
+      "parent": "dist/bash-uEwwvUf7.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 130,
-      "gzip": 100,
+      "uncompressed": 110,
+      "gzip": 86,
       "brotli": 0,
-      "parent": "dist/bf-DyrOHY0l.js"
+      "parent": "dist/bf-CihwUlpP.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 175,
-      "gzip": 110,
+      "uncompressed": 155,
+      "gzip": 96,
       "brotli": 0,
-      "parent": "dist/c-Du-5HtYA.js"
+      "parent": "dist/c-2Vx-7NUu.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 194,
-      "gzip": 111,
+      "uncompressed": 174,
+      "gzip": 97,
       "brotli": 0,
-      "parent": "dist/css-zcoqwlxa.js"
+      "parent": "dist/css-CnI45guZ.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 107,
-      "gzip": 93,
+      "uncompressed": 87,
+      "gzip": 80,
       "brotli": 0,
-      "parent": "dist/csv-CEW8W5c_.js"
+      "parent": "dist/csv-BfIfaf5n.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 130,
+      "uncompressed": 110,
+      "gzip": 88,
+      "brotli": 0,
+      "parent": "dist/diff-D-uBnrEq.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 385,
+      "gzip": 156,
+      "brotli": 0,
+      "parent": "dist/dist-CKz4NGMh.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 156,
       "gzip": 101,
       "brotli": 0,
-      "parent": "dist/diff-XVkHtLNu.js"
+      "parent": "dist/docker-CaGXOBf8.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 405,
-      "gzip": 168,
+      "uncompressed": 130,
+      "gzip": 92,
       "brotli": 0,
-      "parent": "dist/dist-BdH_EUdu.js"
+      "parent": "dist/git-DvBKvYpk.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 170,
-      "gzip": 113,
+      "uncompressed": 1738,
+      "gzip": 768,
       "brotli": 0,
-      "parent": "dist/docker-PIn81DgH.js"
+      "parent": "dist/github-dark-DnTm4Fxe.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 150,
-      "gzip": 104,
+      "uncompressed": 1666,
+      "gzip": 741,
       "brotli": 0,
-      "parent": "dist/git-ByN02Eg5.js"
+      "parent": "dist/github-light-Btyh8v2R.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1769,
-      "gzip": 782,
+      "uncompressed": 124,
+      "gzip": 92,
       "brotli": 0,
-      "parent": "dist/github-dark-CTHfNL12.js"
+      "parent": "dist/go-Dlitleeu.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1697,
-      "gzip": 762,
+      "uncompressed": 379,
+      "gzip": 110,
       "brotli": 0,
-      "parent": "dist/github-light-OLdb5Tfn.js"
+      "parent": "dist/html-Y5TKY4JH.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 144,
-      "gzip": 105,
+      "uncompressed": 140,
+      "gzip": 99,
       "brotli": 0,
-      "parent": "dist/go-X8dsnhRi.js"
+      "parent": "dist/http-BOikkMuU.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 389,
-      "gzip": 126,
+      "uncompressed": 117,
+      "gzip": 90,
       "brotli": 0,
-      "parent": "dist/html-DMgKiosp.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 160,
-      "gzip": 114,
-      "brotli": 0,
-      "parent": "dist/http-BAlZb4g1.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 137,
-      "gzip": 102,
-      "brotli": 0,
-      "parent": "dist/ini-BRzSgkFu.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 146,
-      "gzip": 109,
-      "brotli": 0,
-      "parent": "dist/java-iDtrcWRK.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 276,
-      "gzip": 121,
-      "brotli": 0,
-      "parent": "dist/js-RUYE5mJC.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 225,
-      "gzip": 117,
-      "brotli": 0,
-      "parent": "dist/jsdoc-C7d4L3dP.js"
+      "parent": "dist/ini-Cxymntwe.js"
     },
     {
       "kind": "chunk",
@@ -222,562 +192,592 @@
       "type": "other",
       "format": "other",
       "uncompressed": 126,
-      "gzip": 103,
+      "gzip": 95,
       "brotli": 0,
-      "parent": "dist/json-B1YjY9ed.js"
+      "parent": "dist/java-CJ3XlR0p.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 259,
-      "gzip": 120,
-      "brotli": 0,
-      "parent": "dist/leanpub-md-BMEaP6OR.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 137,
-      "gzip": 102,
-      "brotli": 0,
-      "parent": "dist/log-C89tvDiU.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 139,
+      "uncompressed": 256,
       "gzip": 106,
       "brotli": 0,
-      "parent": "dist/lua-DChoWFAU.js"
+      "parent": "dist/js-ncYISqw_.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 152,
-      "gzip": 105,
+      "uncompressed": 205,
+      "gzip": 102,
       "brotli": 0,
-      "parent": "dist/make-6dP4GZxe.js"
+      "parent": "dist/jsdoc-Dxsg_e99.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 203,
-      "gzip": 115,
+      "uncompressed": 106,
+      "gzip": 90,
       "brotli": 0,
-      "parent": "dist/md-DQ4L1VUm.js"
+      "parent": "dist/json-ByflsNNO.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 2148,
-      "gzip": 299,
+      "uncompressed": 239,
+      "gzip": 107,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/leanpub-md-BYiPpDE3.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1263,
-      "gzip": 265,
+      "uncompressed": 117,
+      "gzip": 91,
       "brotli": 0,
-      "parent": "dist/micromark-extension-gfm-table-DkJDFAXs.js"
+      "parent": "dist/log-CVW3cEEd.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 273,
+      "uncompressed": 119,
+      "gzip": 93,
+      "brotli": 0,
+      "parent": "dist/lua-DqC6XE_F.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 132,
+      "gzip": 92,
+      "brotli": 0,
+      "parent": "dist/make--sL8I6x8.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 183,
+      "gzip": 99,
+      "brotli": 0,
+      "parent": "dist/md-DqtGCSF-.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 1873,
+      "gzip": 286,
+      "brotli": 0,
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 1183,
+      "gzip": 251,
+      "brotli": 0,
+      "parent": "dist/micromark-extension-gfm-table-CEkUbZPg.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 233,
+      "gzip": 127,
+      "brotli": 0,
+      "parent": "dist/micromark-factory-space-DcuWtNLJ.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 233,
       "gzip": 140,
       "brotli": 0,
-      "parent": "dist/micromark-factory-space-Cq-2i9SZ.js"
+      "parent": "dist/micromark-factory-whitespace-DQddvlEi.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 273,
-      "gzip": 152,
+      "uncompressed": 117,
+      "gzip": 92,
       "brotli": 0,
-      "parent": "dist/micromark-factory-whitespace-DvA2Lja_.js"
+      "parent": "dist/pl-Di6YUPZ1.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 137,
-      "gzip": 106,
+      "uncompressed": 87,
+      "gzip": 82,
       "brotli": 0,
-      "parent": "dist/pl-D-icLzBp.js"
+      "parent": "dist/plain-DaA_Cnaz.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 107,
+      "uncompressed": 170,
+      "gzip": 97,
+      "brotli": 0,
+      "parent": "dist/py-DTQrUYnT.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 133,
+      "gzip": 95,
+      "brotli": 0,
+      "parent": "dist/regex-CSwR4EBE.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 124,
       "gzip": 94,
       "brotli": 0,
-      "parent": "dist/plain-CKkAWdMi.js"
+      "parent": "dist/rs-DXisyNTX.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 182,
-      "gzip": 111,
-      "brotli": 0,
-      "parent": "dist/py-ChyNH1Ow.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 153,
-      "gzip": 108,
-      "brotli": 0,
-      "parent": "dist/regex--5bDGxnZ.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 144,
-      "gzip": 107,
-      "brotli": 0,
-      "parent": "dist/rs-B4sYrwTu.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 150,
-      "gzip": 117,
-      "brotli": 0,
-      "parent": "dist/sql-DsYRlcMF.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 149,
-      "gzip": 105,
-      "brotli": 0,
-      "parent": "dist/todo-CGLS57ju.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 152,
-      "gzip": 105,
-      "brotli": 0,
-      "parent": "dist/toml-Dyf4QHlN.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 288,
-      "gzip": 121,
-      "brotli": 0,
-      "parent": "dist/ts-DNwPH4R-.js"
-    },
-    {
-      "kind": "chunk",
-      "name": "[unassigned]",
-      "type": "other",
-      "format": "other",
-      "uncompressed": 143,
+      "uncompressed": 130,
       "gzip": 102,
       "brotli": 0,
-      "parent": "dist/uri-837VxUwj.js"
+      "parent": "dist/sql-BKm1QM81.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 280,
-      "gzip": 148,
+      "uncompressed": 129,
+      "gzip": 93,
       "brotli": 0,
-      "parent": "dist/xml-CItgL9jR.js"
+      "parent": "dist/todo-hznppggB.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 146,
+      "uncompressed": 132,
+      "gzip": 93,
+      "brotli": 0,
+      "parent": "dist/toml-BSJvrjed.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 268,
       "gzip": 107,
       "brotli": 0,
-      "parent": "dist/yaml-B6q2zAjl.js"
+      "parent": "dist/ts-Cu1EE1vE.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 123,
+      "gzip": 89,
+      "brotli": 0,
+      "parent": "dist/uri-BjFtaw-4.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 277,
+      "gzip": 143,
+      "brotli": 0,
+      "parent": "dist/xml-Ck5EQeOJ.js"
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 126,
+      "gzip": 93,
+      "brotli": 0,
+      "parent": "dist/yaml-CwOplpNv.js"
     },
     {
       "kind": "asset",
-      "name": "dist/asm-BlBFo9kg.js",
+      "name": "dist/asm-BZCKuEhA.js",
       "type": "script",
-      "uncompressed": 458,
-      "gzip": 279,
+      "uncompressed": 438,
+      "gzip": 266,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/bash-DBdZzU-Z.js",
+      "name": "dist/bash-uEwwvUf7.js",
       "type": "script",
-      "uncompressed": 916,
-      "gzip": 519,
+      "uncompressed": 928,
+      "gzip": 507,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/bf-DyrOHY0l.js",
+      "name": "dist/bf-CihwUlpP.js",
       "type": "script",
-      "uncompressed": 305,
-      "gzip": 214,
+      "uncompressed": 285,
+      "gzip": 198,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/c-Du-5HtYA.js",
+      "name": "dist/c-2Vx-7NUu.js",
       "type": "script",
-      "uncompressed": 909,
-      "gzip": 522,
+      "uncompressed": 889,
+      "gzip": 510,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/css-zcoqwlxa.js",
+      "name": "dist/css-CnI45guZ.js",
       "type": "script",
-      "uncompressed": 901,
-      "gzip": 431,
+      "uncompressed": 881,
+      "gzip": 419,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/csv-CEW8W5c_.js",
+      "name": "dist/csv-BfIfaf5n.js",
       "type": "script",
-      "uncompressed": 173,
-      "gzip": 162,
+      "uncompressed": 153,
+      "gzip": 149,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/diff-XVkHtLNu.js",
+      "name": "dist/diff-D-uBnrEq.js",
       "type": "script",
-      "uncompressed": 319,
-      "gzip": 216,
+      "uncompressed": 299,
+      "gzip": 202,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/dist-BdH_EUdu.js",
+      "name": "dist/dist-CKz4NGMh.js",
       "type": "script",
-      "uncompressed": 4983,
-      "gzip": 1979,
+      "uncompressed": 4964,
+      "gzip": 1960,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/docker-PIn81DgH.js",
+      "name": "dist/docker-CaGXOBf8.js",
       "type": "script",
-      "uncompressed": 1081,
-      "gzip": 652,
+      "uncompressed": 1093,
+      "gzip": 640,
       "brotli": 0
     },
     {
       "kind": "asset",
       "name": "dist/dpuse-tool-micromark-markdown-parser.es.js",
       "type": "script",
-      "uncompressed": 76900,
-      "gzip": 19219,
+      "uncompressed": 75752,
+      "gzip": 19168,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/git-ByN02Eg5.js",
+      "name": "dist/git-DvBKvYpk.js",
       "type": "script",
-      "uncompressed": 497,
-      "gzip": 285,
+      "uncompressed": 477,
+      "gzip": 273,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/github-dark-CTHfNL12.js",
+      "name": "dist/github-dark-DnTm4Fxe.js",
       "type": "script",
-      "uncompressed": 1769,
-      "gzip": 782,
+      "uncompressed": 1738,
+      "gzip": 768,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/github-light-OLdb5Tfn.js",
+      "name": "dist/github-light-Btyh8v2R.js",
       "type": "script",
-      "uncompressed": 1697,
-      "gzip": 762,
+      "uncompressed": 1666,
+      "gzip": 741,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/go-X8dsnhRi.js",
+      "name": "dist/go-Dlitleeu.js",
       "type": "script",
-      "uncompressed": 656,
-      "gzip": 408,
+      "uncompressed": 636,
+      "gzip": 395,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/html-DMgKiosp.js",
+      "name": "dist/html-Y5TKY4JH.js",
       "type": "script",
-      "uncompressed": 2174,
-      "gzip": 925,
+      "uncompressed": 2309,
+      "gzip": 953,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/http-BAlZb4g1.js",
+      "name": "dist/http-BOikkMuU.js",
       "type": "script",
-      "uncompressed": 1996,
-      "gzip": 1098,
+      "uncompressed": 1976,
+      "gzip": 1084,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/ini-BRzSgkFu.js",
+      "name": "dist/ini-Cxymntwe.js",
       "type": "script",
-      "uncompressed": 358,
-      "gzip": 236,
+      "uncompressed": 338,
+      "gzip": 223,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/java-iDtrcWRK.js",
+      "name": "dist/java-CJ3XlR0p.js",
       "type": "script",
-      "uncompressed": 883,
-      "gzip": 536,
+      "uncompressed": 863,
+      "gzip": 523,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/js-RUYE5mJC.js",
+      "name": "dist/js-ncYISqw_.js",
       "type": "script",
-      "uncompressed": 1926,
-      "gzip": 968,
+      "uncompressed": 1906,
+      "gzip": 954,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/jsdoc-C7d4L3dP.js",
+      "name": "dist/jsdoc-Dxsg_e99.js",
       "type": "script",
-      "uncompressed": 632,
-      "gzip": 348,
+      "uncompressed": 612,
+      "gzip": 334,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/json-B1YjY9ed.js",
+      "name": "dist/json-ByflsNNO.js",
       "type": "script",
-      "uncompressed": 341,
-      "gzip": 251,
+      "uncompressed": 321,
+      "gzip": 237,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/languages-CUONw0-I.js",
+      "name": "dist/languages-DGFg_hid.js",
       "type": "script",
       "uncompressed": 1572,
-      "gzip": 689,
+      "gzip": 682,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/leanpub-md-BMEaP6OR.js",
+      "name": "dist/leanpub-md-BYiPpDE3.js",
       "type": "script",
-      "uncompressed": 2853,
-      "gzip": 1332,
+      "uncompressed": 2837,
+      "gzip": 1316,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/log-C89tvDiU.js",
+      "name": "dist/log-CVW3cEEd.js",
       "type": "script",
-      "uncompressed": 482,
-      "gzip": 298,
+      "uncompressed": 462,
+      "gzip": 286,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/lua-DChoWFAU.js",
+      "name": "dist/lua-DqC6XE_F.js",
       "type": "script",
-      "uncompressed": 535,
-      "gzip": 352,
+      "uncompressed": 515,
+      "gzip": 340,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/make-6dP4GZxe.js",
+      "name": "dist/make--sL8I6x8.js",
       "type": "script",
-      "uncompressed": 496,
+      "uncompressed": 476,
+      "gzip": 290,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/md-DqtGCSF-.js",
+      "type": "script",
+      "uncompressed": 2291,
+      "gzip": 1206,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/micromark-extension-directive-BUc6O6Ix.js",
+      "type": "script",
+      "uncompressed": 18610,
+      "gzip": 5141,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/micromark-extension-gfm-table-CEkUbZPg.js",
+      "type": "script",
+      "uncompressed": 9840,
+      "gzip": 2795,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/micromark-factory-space-DcuWtNLJ.js",
+      "type": "script",
+      "uncompressed": 959,
+      "gzip": 490,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/micromark-factory-whitespace-DQddvlEi.js",
+      "type": "script",
+      "uncompressed": 631,
+      "gzip": 406,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/pl-Di6YUPZ1.js",
+      "type": "script",
+      "uncompressed": 587,
+      "gzip": 394,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/plain-DaA_Cnaz.js",
+      "type": "script",
+      "uncompressed": 122,
+      "gzip": 127,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/py-DTQrUYnT.js",
+      "type": "script",
+      "uncompressed": 965,
+      "gzip": 512,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/regex-CSwR4EBE.js",
+      "type": "script",
+      "uncompressed": 376,
+      "gzip": 252,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/rs-DXisyNTX.js",
+      "type": "script",
+      "uncompressed": 768,
+      "gzip": 482,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/sql-BKm1QM81.js",
+      "type": "script",
+      "uncompressed": 3190,
+      "gzip": 1790,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/todo-hznppggB.js",
+      "type": "script",
+      "uncompressed": 377,
+      "gzip": 256,
+      "brotli": 0
+    },
+    {
+      "kind": "asset",
+      "name": "dist/toml-BSJvrjed.js",
+      "type": "script",
+      "uncompressed": 513,
       "gzip": 302,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/md-DQ4L1VUm.js",
+      "name": "dist/ts-Cu1EE1vE.js",
       "type": "script",
-      "uncompressed": 2307,
-      "gzip": 1223,
+      "uncompressed": 2133,
+      "gzip": 1036,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/micromark-extension-directive-q9r1sYsN.js",
+      "name": "dist/uri-BjFtaw-4.js",
       "type": "script",
-      "uncompressed": 18885,
-      "gzip": 5138,
+      "uncompressed": 389,
+      "gzip": 239,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/micromark-extension-gfm-table-DkJDFAXs.js",
+      "name": "dist/xml-Ck5EQeOJ.js",
       "type": "script",
-      "uncompressed": 9926,
-      "gzip": 2813,
+      "uncompressed": 1250,
+      "gzip": 663,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/micromark-factory-space-Cq-2i9SZ.js",
+      "name": "dist/yaml-CwOplpNv.js",
       "type": "script",
-      "uncompressed": 1002,
-      "gzip": 505,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/micromark-factory-whitespace-DvA2Lja_.js",
-      "type": "script",
-      "uncompressed": 671,
-      "gzip": 419,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/pl-D-icLzBp.js",
-      "type": "script",
-      "uncompressed": 607,
-      "gzip": 407,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/plain-CKkAWdMi.js",
-      "type": "script",
-      "uncompressed": 142,
-      "gzip": 140,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/py-ChyNH1Ow.js",
-      "type": "script",
-      "uncompressed": 932,
-      "gzip": 507,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/regex--5bDGxnZ.js",
-      "type": "script",
-      "uncompressed": 396,
-      "gzip": 265,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/rs-B4sYrwTu.js",
-      "type": "script",
-      "uncompressed": 788,
-      "gzip": 493,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/sql-DsYRlcMF.js",
-      "type": "script",
-      "uncompressed": 3210,
-      "gzip": 1807,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/todo-CGLS57ju.js",
-      "type": "script",
-      "uncompressed": 397,
-      "gzip": 266,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/toml-Dyf4QHlN.js",
-      "type": "script",
-      "uncompressed": 533,
-      "gzip": 314,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/ts-DNwPH4R-.js",
-      "type": "script",
-      "uncompressed": 2153,
-      "gzip": 1050,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/uri-837VxUwj.js",
-      "type": "script",
-      "uncompressed": 409,
-      "gzip": 251,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/xml-CItgL9jR.js",
-      "type": "script",
-      "uncompressed": 1236,
-      "gzip": 655,
-      "brotli": 0
-    },
-    {
-      "kind": "asset",
-      "name": "dist/yaml-B6q2zAjl.js",
-      "type": "script",
-      "uncompressed": 468,
-      "gzip": 292,
+      "uncompressed": 448,
+      "gzip": 279,
       "brotli": 0
     },
     {
@@ -785,17 +785,17 @@
       "name": "node_modules/@speed-highlight/core/dist/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4203
+      "uncompressed": 4204
     },
     {
       "kind": "chunk",
       "name": "node_modules/@speed-highlight/core/dist/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4578,
-      "gzip": 1811,
+      "uncompressed": 4579,
+      "gzip": 1804,
       "brotli": 0,
-      "parent": "dist/dist-BdH_EUdu.js"
+      "parent": "dist/dist-CKz4NGMh.js"
     },
     {
       "kind": "filesystem",
@@ -810,26 +810,26 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 311,
-      "gzip": 173,
+      "gzip": 174,
       "brotli": 0,
-      "parent": "dist/asm-BlBFo9kg.js"
+      "parent": "dist/asm-BZCKuEhA.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@speed-highlight/core/dist/languages/bash.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 707
+      "uncompressed": 727
     },
     {
       "kind": "chunk",
       "name": "node_modules/@speed-highlight/core/dist/languages/bash.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 754,
-      "gzip": 408,
+      "uncompressed": 780,
+      "gzip": 410,
       "brotli": 0,
-      "parent": "dist/bash-DBdZzU-Z.js"
+      "parent": "dist/bash-uEwwvUf7.js"
     },
     {
       "kind": "filesystem",
@@ -844,9 +844,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 175,
-      "gzip": 114,
+      "gzip": 112,
       "brotli": 0,
-      "parent": "dist/bf-DyrOHY0l.js"
+      "parent": "dist/bf-CihwUlpP.js"
     },
     {
       "kind": "filesystem",
@@ -861,9 +861,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 734,
-      "gzip": 412,
+      "gzip": 414,
       "brotli": 0,
-      "parent": "dist/c-Du-5HtYA.js"
+      "parent": "dist/c-2Vx-7NUu.js"
     },
     {
       "kind": "filesystem",
@@ -878,9 +878,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 707,
-      "gzip": 320,
+      "gzip": 322,
       "brotli": 0,
-      "parent": "dist/css-zcoqwlxa.js"
+      "parent": "dist/css-CnI45guZ.js"
     },
     {
       "kind": "filesystem",
@@ -897,7 +897,7 @@
       "uncompressed": 66,
       "gzip": 69,
       "brotli": 0,
-      "parent": "dist/csv-CEW8W5c_.js"
+      "parent": "dist/csv-BfIfaf5n.js"
     },
     {
       "kind": "filesystem",
@@ -912,26 +912,26 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 189,
-      "gzip": 115,
+      "gzip": 114,
       "brotli": 0,
-      "parent": "dist/diff-XVkHtLNu.js"
+      "parent": "dist/diff-D-uBnrEq.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@speed-highlight/core/dist/languages/docker.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 871
+      "uncompressed": 891
     },
     {
       "kind": "chunk",
       "name": "node_modules/@speed-highlight/core/dist/languages/docker.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 911,
+      "uncompressed": 937,
       "gzip": 539,
       "brotli": 0,
-      "parent": "dist/docker-PIn81DgH.js"
+      "parent": "dist/docker-CaGXOBf8.js"
     },
     {
       "kind": "filesystem",
@@ -948,7 +948,7 @@
       "uncompressed": 347,
       "gzip": 181,
       "brotli": 0,
-      "parent": "dist/git-ByN02Eg5.js"
+      "parent": "dist/git-DvBKvYpk.js"
     },
     {
       "kind": "filesystem",
@@ -965,24 +965,24 @@
       "uncompressed": 512,
       "gzip": 303,
       "brotli": 0,
-      "parent": "dist/go-X8dsnhRi.js"
+      "parent": "dist/go-Dlitleeu.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@speed-highlight/core/dist/languages/html.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1658
+      "uncompressed": 1779
     },
     {
       "kind": "chunk",
       "name": "node_modules/@speed-highlight/core/dist/languages/html.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1785,
-      "gzip": 799,
+      "uncompressed": 1930,
+      "gzip": 843,
       "brotli": 0,
-      "parent": "dist/html-DMgKiosp.js"
+      "parent": "dist/html-Y5TKY4JH.js"
     },
     {
       "kind": "filesystem",
@@ -997,9 +997,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1836,
-      "gzip": 984,
+      "gzip": 985,
       "brotli": 0,
-      "parent": "dist/http-BAlZb4g1.js"
+      "parent": "dist/http-BOikkMuU.js"
     },
     {
       "kind": "filesystem",
@@ -1021,9 +1021,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 221,
-      "gzip": 134,
+      "gzip": 133,
       "brotli": 0,
-      "parent": "dist/ini-BRzSgkFu.js"
+      "parent": "dist/ini-Cxymntwe.js"
     },
     {
       "kind": "filesystem",
@@ -1038,9 +1038,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 737,
-      "gzip": 427,
+      "gzip": 428,
       "brotli": 0,
-      "parent": "dist/java-iDtrcWRK.js"
+      "parent": "dist/java-CJ3XlR0p.js"
     },
     {
       "kind": "filesystem",
@@ -1055,9 +1055,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1650,
-      "gzip": 847,
+      "gzip": 848,
       "brotli": 0,
-      "parent": "dist/js-RUYE5mJC.js"
+      "parent": "dist/js-ncYISqw_.js"
     },
     {
       "kind": "filesystem",
@@ -1072,9 +1072,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 407,
-      "gzip": 231,
+      "gzip": 232,
       "brotli": 0,
-      "parent": "dist/jsdoc-C7d4L3dP.js"
+      "parent": "dist/jsdoc-Dxsg_e99.js"
     },
     {
       "kind": "filesystem",
@@ -1089,26 +1089,26 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 215,
-      "gzip": 148,
+      "gzip": 147,
       "brotli": 0,
-      "parent": "dist/json-B1YjY9ed.js"
+      "parent": "dist/json-ByflsNNO.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@speed-highlight/core/dist/languages/leanpub-md.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2406
+      "uncompressed": 2411
     },
     {
       "kind": "chunk",
       "name": "node_modules/@speed-highlight/core/dist/languages/leanpub-md.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2594,
-      "gzip": 1212,
+      "uncompressed": 2598,
+      "gzip": 1209,
       "brotli": 0,
-      "parent": "dist/leanpub-md-BMEaP6OR.js"
+      "parent": "dist/leanpub-md-BYiPpDE3.js"
     },
     {
       "kind": "filesystem",
@@ -1123,9 +1123,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 345,
-      "gzip": 196,
+      "gzip": 195,
       "brotli": 0,
-      "parent": "dist/log-C89tvDiU.js"
+      "parent": "dist/log-CVW3cEEd.js"
     },
     {
       "kind": "filesystem",
@@ -1140,9 +1140,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 396,
-      "gzip": 246,
+      "gzip": 247,
       "brotli": 0,
-      "parent": "dist/lua-DChoWFAU.js"
+      "parent": "dist/lua-DqC6XE_F.js"
     },
     {
       "kind": "filesystem",
@@ -1157,26 +1157,26 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 344,
-      "gzip": 197,
+      "gzip": 198,
       "brotli": 0,
-      "parent": "dist/make-6dP4GZxe.js"
+      "parent": "dist/make--sL8I6x8.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@speed-highlight/core/dist/languages/md.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1941
+      "uncompressed": 1946
     },
     {
       "kind": "chunk",
       "name": "node_modules/@speed-highlight/core/dist/languages/md.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2104,
-      "gzip": 1108,
+      "uncompressed": 2108,
+      "gzip": 1107,
       "brotli": 0,
-      "parent": "dist/md-DQ4L1VUm.js"
+      "parent": "dist/md-DqtGCSF-.js"
     },
     {
       "kind": "filesystem",
@@ -1191,9 +1191,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 470,
-      "gzip": 301,
+      "gzip": 302,
       "brotli": 0,
-      "parent": "dist/pl-D-icLzBp.js"
+      "parent": "dist/pl-Di6YUPZ1.js"
     },
     {
       "kind": "filesystem",
@@ -1208,26 +1208,26 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 35,
-      "gzip": 46,
+      "gzip": 45,
       "brotli": 0,
-      "parent": "dist/plain-CKkAWdMi.js"
+      "parent": "dist/plain-DaA_Cnaz.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@speed-highlight/core/dist/languages/py.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 694
+      "uncompressed": 733
     },
     {
       "kind": "chunk",
       "name": "node_modules/@speed-highlight/core/dist/languages/py.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 750,
-      "gzip": 396,
+      "uncompressed": 795,
+      "gzip": 415,
       "brotli": 0,
-      "parent": "dist/py-ChyNH1Ow.js"
+      "parent": "dist/py-DTQrUYnT.js"
     },
     {
       "kind": "filesystem",
@@ -1244,7 +1244,7 @@
       "uncompressed": 243,
       "gzip": 157,
       "brotli": 0,
-      "parent": "dist/regex--5bDGxnZ.js"
+      "parent": "dist/regex-CSwR4EBE.js"
     },
     {
       "kind": "filesystem",
@@ -1259,9 +1259,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 644,
-      "gzip": 386,
+      "gzip": 388,
       "brotli": 0,
-      "parent": "dist/rs-B4sYrwTu.js"
+      "parent": "dist/rs-DXisyNTX.js"
     },
     {
       "kind": "filesystem",
@@ -1276,9 +1276,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3060,
-      "gzip": 1690,
+      "gzip": 1688,
       "brotli": 0,
-      "parent": "dist/sql-DsYRlcMF.js"
+      "parent": "dist/sql-BKm1QM81.js"
     },
     {
       "kind": "filesystem",
@@ -1293,9 +1293,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 248,
-      "gzip": 161,
+      "gzip": 163,
       "brotli": 0,
-      "parent": "dist/todo-CGLS57ju.js"
+      "parent": "dist/todo-hznppggB.js"
     },
     {
       "kind": "filesystem",
@@ -1312,7 +1312,7 @@
       "uncompressed": 381,
       "gzip": 209,
       "brotli": 0,
-      "parent": "dist/toml-Dyf4QHlN.js"
+      "parent": "dist/toml-BSJvrjed.js"
     },
     {
       "kind": "filesystem",
@@ -1329,7 +1329,7 @@
       "uncompressed": 1865,
       "gzip": 929,
       "brotli": 0,
-      "parent": "dist/ts-DNwPH4R-.js"
+      "parent": "dist/ts-Cu1EE1vE.js"
     },
     {
       "kind": "filesystem",
@@ -1344,26 +1344,26 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 266,
-      "gzip": 149,
+      "gzip": 150,
       "brotli": 0,
-      "parent": "dist/uri-837VxUwj.js"
+      "parent": "dist/uri-BjFtaw-4.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@speed-highlight/core/dist/languages/xml.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 991
+      "uncompressed": 1017
     },
     {
       "kind": "chunk",
       "name": "node_modules/@speed-highlight/core/dist/languages/xml.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 956,
-      "gzip": 507,
+      "uncompressed": 973,
+      "gzip": 520,
       "brotli": 0,
-      "parent": "dist/xml-CItgL9jR.js"
+      "parent": "dist/xml-Ck5EQeOJ.js"
     },
     {
       "kind": "filesystem",
@@ -1378,23 +1378,23 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 322,
-      "gzip": 185,
+      "gzip": 186,
       "brotli": 0,
-      "parent": "dist/yaml-B6q2zAjl.js"
+      "parent": "dist/yaml-CwOplpNv.js"
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@speed-highlight/core/dist/themes/github-dark.css?raw",
       "type": "other",
       "format": "other",
-      "uncompressed": 1659
+      "uncompressed": 1648
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@speed-highlight/core/dist/themes/github-light.css?raw",
       "type": "other",
       "format": "other",
-      "uncompressed": 1586
+      "uncompressed": 1575
     },
     {
       "kind": "filesystem",
@@ -1409,9 +1409,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 656,
-      "gzip": 300,
+      "gzip": 302,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -1426,9 +1426,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 332,
-      "gzip": 147,
+      "gzip": 148,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -1443,9 +1443,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 196,
-      "gzip": 140,
+      "gzip": 139,
       "brotli": 0,
-      "parent": "dist/micromark-factory-whitespace-DvA2Lja_.js"
+      "parent": "dist/micromark-factory-whitespace-DQddvlEi.js"
     },
     {
       "kind": "filesystem",
@@ -1462,7 +1462,7 @@
       "uncompressed": 120,
       "gzip": 97,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -1479,7 +1479,7 @@
       "uncompressed": 39,
       "gzip": 44,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -1494,9 +1494,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 97,
-      "gzip": 87,
+      "gzip": 88,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -1511,9 +1511,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 142,
-      "gzip": 101,
+      "gzip": 102,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -1535,7 +1535,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2437,
-      "gzip": 610,
+      "gzip": 609,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1569,7 +1569,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 198,
-      "gzip": 107,
+      "gzip": 106,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1637,7 +1637,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2703,
-      "gzip": 559,
+      "gzip": 558,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1654,7 +1654,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1015,
-      "gzip": 295,
+      "gzip": 294,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1671,7 +1671,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1602,
-      "gzip": 434,
+      "gzip": 433,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1739,7 +1739,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1329,
-      "gzip": 355,
+      "gzip": 354,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1756,7 +1756,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 4422,
-      "gzip": 847,
+      "gzip": 845,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1773,7 +1773,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3082,
-      "gzip": 532,
+      "gzip": 531,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1790,7 +1790,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3706,
-      "gzip": 823,
+      "gzip": 821,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1807,7 +1807,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 481,
-      "gzip": 181,
+      "gzip": 180,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1858,7 +1858,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2986,
-      "gzip": 634,
+      "gzip": 632,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1875,7 +1875,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1340,
-      "gzip": 416,
+      "gzip": 415,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1916,9 +1916,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3244,
-      "gzip": 757,
+      "gzip": 762,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -1933,9 +1933,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1177,
-      "gzip": 320,
+      "gzip": 322,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -1950,9 +1950,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1157,
-      "gzip": 328,
+      "gzip": 330,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -1967,9 +1967,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2347,
-      "gzip": 529,
+      "gzip": 519,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -1984,9 +1984,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 842,
-      "gzip": 282,
+      "gzip": 284,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -2001,9 +2001,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 324,
-      "gzip": 153,
+      "gzip": 152,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -2018,9 +2018,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3013,
-      "gzip": 606,
+      "gzip": 610,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -2035,9 +2035,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 67,
-      "gzip": 63,
+      "gzip": 64,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -2059,9 +2059,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 717,
-      "gzip": 332,
+      "gzip": 331,
       "brotli": 0,
-      "parent": "dist/micromark-extension-gfm-table-DkJDFAXs.js"
+      "parent": "dist/micromark-extension-gfm-table-CEkUbZPg.js"
     },
     {
       "kind": "filesystem",
@@ -2076,9 +2076,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1755,
-      "gzip": 483,
+      "gzip": 482,
       "brotli": 0,
-      "parent": "dist/micromark-extension-gfm-table-DkJDFAXs.js"
+      "parent": "dist/micromark-extension-gfm-table-CEkUbZPg.js"
     },
     {
       "kind": "filesystem",
@@ -2095,7 +2095,7 @@
       "uncompressed": 505,
       "gzip": 239,
       "brotli": 0,
-      "parent": "dist/micromark-extension-gfm-table-DkJDFAXs.js"
+      "parent": "dist/micromark-extension-gfm-table-CEkUbZPg.js"
     },
     {
       "kind": "filesystem",
@@ -2109,10 +2109,10 @@
       "name": "node_modules/micromark-extension-gfm-table/lib/syntax.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5686,
-      "gzip": 1495,
+      "uncompressed": 5680,
+      "gzip": 1492,
       "brotli": 0,
-      "parent": "dist/micromark-extension-gfm-table-DkJDFAXs.js"
+      "parent": "dist/micromark-extension-gfm-table-CEkUbZPg.js"
     },
     {
       "kind": "filesystem",
@@ -2126,8 +2126,8 @@
       "name": "node_modules/micromark-factory-destination/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1128,
-      "gzip": 281,
+      "uncompressed": 1125,
+      "gzip": 279,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2160,10 +2160,10 @@
       "name": "node_modules/micromark-factory-space/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 215,
-      "gzip": 135,
+      "uncompressed": 212,
+      "gzip": 133,
       "brotli": 0,
-      "parent": "dist/micromark-factory-space-Cq-2i9SZ.js"
+      "parent": "dist/micromark-factory-space-DcuWtNLJ.js"
     },
     {
       "kind": "filesystem",
@@ -2195,9 +2195,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 202,
-      "gzip": 127,
+      "gzip": 126,
       "brotli": 0,
-      "parent": "dist/micromark-factory-whitespace-DvA2Lja_.js"
+      "parent": "dist/micromark-factory-whitespace-DQddvlEi.js"
     },
     {
       "kind": "filesystem",
@@ -2214,7 +2214,7 @@
       "uncompressed": 514,
       "gzip": 230,
       "brotli": 0,
-      "parent": "dist/micromark-factory-space-Cq-2i9SZ.js"
+      "parent": "dist/micromark-factory-space-DcuWtNLJ.js"
     },
     {
       "kind": "filesystem",
@@ -2229,7 +2229,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 387,
-      "gzip": 164,
+      "gzip": 163,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2297,7 +2297,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 803,
-      "gzip": 284,
+      "gzip": 283,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2382,7 +2382,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 840,
-      "gzip": 317,
+      "gzip": 316,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2398,8 +2398,8 @@
       "name": "node_modules/micromark-util-subtokenize/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2224,
-      "gzip": 646,
+      "uncompressed": 2221,
+      "gzip": 644,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2415,8 +2415,8 @@
       "name": "node_modules/micromark-util-subtokenize/lib/splice-buffer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1767,
-      "gzip": 408,
+      "uncompressed": 1746,
+      "gzip": 403,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2433,7 +2433,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 127,
-      "gzip": 90,
+      "gzip": 89,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2449,8 +2449,8 @@
       "name": "node_modules/micromark/lib/compile.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 8199,
-      "gzip": 1781,
+      "uncompressed": 8160,
+      "gzip": 1772,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2467,7 +2467,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 448,
-      "gzip": 180,
+      "gzip": 179,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2484,7 +2484,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3719,
-      "gzip": 1047,
+      "gzip": 1045,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2500,8 +2500,8 @@
       "name": "node_modules/micromark/lib/initialize/content.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 623,
-      "gzip": 219,
+      "uncompressed": 599,
+      "gzip": 215,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2517,8 +2517,8 @@
       "name": "node_modules/micromark/lib/initialize/document.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2733,
-      "gzip": 739,
+      "uncompressed": 2709,
+      "gzip": 734,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2534,8 +2534,8 @@
       "name": "node_modules/micromark/lib/initialize/flow.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 548,
-      "gzip": 173,
+      "uncompressed": 524,
+      "gzip": 168,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2551,8 +2551,8 @@
       "name": "node_modules/micromark/lib/initialize/text.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1909,
-      "gzip": 617,
+      "uncompressed": 1894,
+      "gzip": 612,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2586,7 +2586,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 46,
-      "gzip": 47,
+      "gzip": 46,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2603,7 +2603,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 839,
-      "gzip": 337,
+      "gzip": 336,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2627,9 +2627,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3180,
-      "gzip": 1025,
+      "gzip": 1029,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-q9r1sYsN.js"
+      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
     },
     {
       "kind": "filesystem",
@@ -2644,7 +2644,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1919,
-      "gzip": 533,
+      "gzip": 532,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2653,15 +2653,15 @@
       "name": "src/index.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5691
+      "uncompressed": 5686
     },
     {
       "kind": "chunk",
       "name": "src/index.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3792,
-      "gzip": 1082,
+      "uncompressed": 3787,
+      "gzip": 1078,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     }
@@ -2915,235 +2915,235 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/asm-BlBFo9kg.js",
+      "source": "dist/asm-BZCKuEhA.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/asm.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/bash-DBdZzU-Z.js",
+      "source": "dist/bash-uEwwvUf7.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/bash.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/bf-DyrOHY0l.js",
+      "source": "dist/bf-CihwUlpP.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/bf.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/c-Du-5HtYA.js",
+      "source": "dist/c-2Vx-7NUu.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/c.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/css-zcoqwlxa.js",
+      "source": "dist/css-CnI45guZ.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/css.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/csv-CEW8W5c_.js",
+      "source": "dist/csv-BfIfaf5n.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/csv.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/diff-XVkHtLNu.js",
+      "source": "dist/diff-D-uBnrEq.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/diff.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/dist-BdH_EUdu.js",
+      "source": "dist/dist-CKz4NGMh.js",
       "target": "node_modules/@speed-highlight/core/dist/index.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/docker-PIn81DgH.js",
+      "source": "dist/docker-CaGXOBf8.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/docker.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/git-ByN02Eg5.js",
+      "source": "dist/git-DvBKvYpk.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/git.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/github-dark-CTHfNL12.js",
+      "source": "dist/github-dark-DnTm4Fxe.js",
       "target": "node_modules/@speed-highlight/core/dist/themes/github-dark.css?raw",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/github-light-OLdb5Tfn.js",
+      "source": "dist/github-light-Btyh8v2R.js",
       "target": "node_modules/@speed-highlight/core/dist/themes/github-light.css?raw",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/go-X8dsnhRi.js",
+      "source": "dist/go-Dlitleeu.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/go.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/html-DMgKiosp.js",
+      "source": "dist/html-Y5TKY4JH.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/html.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/http-BAlZb4g1.js",
+      "source": "dist/http-BOikkMuU.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/http.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/ini-BRzSgkFu.js",
+      "source": "dist/ini-Cxymntwe.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/ini.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/java-iDtrcWRK.js",
+      "source": "dist/java-CJ3XlR0p.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/java.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/js-RUYE5mJC.js",
+      "source": "dist/js-ncYISqw_.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/js.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/jsdoc-C7d4L3dP.js",
+      "source": "dist/jsdoc-Dxsg_e99.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/jsdoc.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/json-B1YjY9ed.js",
+      "source": "dist/json-ByflsNNO.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/json.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/leanpub-md-BMEaP6OR.js",
+      "source": "dist/leanpub-md-BYiPpDE3.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/leanpub-md.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/log-C89tvDiU.js",
+      "source": "dist/log-CVW3cEEd.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/log.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/lua-DChoWFAU.js",
+      "source": "dist/lua-DqC6XE_F.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/lua.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/make-6dP4GZxe.js",
+      "source": "dist/make--sL8I6x8.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/make.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/md-DQ4L1VUm.js",
+      "source": "dist/md-DqtGCSF-.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/md.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/micromark-extension-directive-q9r1sYsN.js",
+      "source": "dist/micromark-extension-directive-BUc6O6Ix.js",
       "target": "node_modules/micromark-extension-directive/index.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/micromark-extension-gfm-table-DkJDFAXs.js",
+      "source": "dist/micromark-extension-gfm-table-CEkUbZPg.js",
       "target": "node_modules/micromark-extension-gfm-table/index.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/pl-D-icLzBp.js",
+      "source": "dist/pl-Di6YUPZ1.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/pl.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/plain-CKkAWdMi.js",
+      "source": "dist/plain-DaA_Cnaz.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/plain.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/py-ChyNH1Ow.js",
+      "source": "dist/py-DTQrUYnT.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/py.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/regex--5bDGxnZ.js",
+      "source": "dist/regex-CSwR4EBE.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/regex.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/rs-B4sYrwTu.js",
+      "source": "dist/rs-DXisyNTX.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/rs.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/sql-DsYRlcMF.js",
+      "source": "dist/sql-BKm1QM81.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/sql.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/todo-CGLS57ju.js",
+      "source": "dist/todo-hznppggB.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/todo.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/toml-Dyf4QHlN.js",
+      "source": "dist/toml-BSJvrjed.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/toml.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/ts-DNwPH4R-.js",
+      "source": "dist/ts-Cu1EE1vE.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/ts.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/uri-837VxUwj.js",
+      "source": "dist/uri-BjFtaw-4.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/uri.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/xml-CItgL9jR.js",
+      "source": "dist/xml-Ck5EQeOJ.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/xml.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/yaml-B6q2zAjl.js",
+      "source": "dist/yaml-CwOplpNv.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/yaml.js",
       "original": null
     }

@@ -154,7 +154,7 @@ function createCodeBlockHtmlExtension(): HtmlExtension {
                 this.resume(); // Discard the captured code text.
                 const rawContent = blockData.codeContent.join('\n');
                 const language = blockData.lang || 'plain';
-                let html = '';
+                let html: string;
                 // visual/formula/highcharts are top-level block types (```visual, not ```json dpuse-visual); every
                 // other language, including plain json, falls through to default syntax highlighting.
                 switch (language) {

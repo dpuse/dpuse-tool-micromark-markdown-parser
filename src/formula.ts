@@ -39,7 +39,6 @@ export function generateMathML(expression: string): string {
 // ── Helpers ──────────────────────────────────────────────────────────────────────────────────────────────────────────
 
 function tokenizeExpression(expression: string): string[] {
-    // eslint-disable-next-line security/detect-unsafe-regex -- False positive: no catastrophic backtracking, verified with safe-regex and empirical fuzzing.
     return expression.match(/[A-Z][A-Z ]*|\d+(?:\.\d+)?|[=()+\-*/]/gi)?.map((t) => t.trim()) ?? [];
 }
 

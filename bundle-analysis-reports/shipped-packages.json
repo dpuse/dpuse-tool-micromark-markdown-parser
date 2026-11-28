@@ -1,6 +1,6 @@
 {
     "packages": [
-        "@speed-highlight/core@2.1.0",
+        "@speed-highlight/core@2.2.3",
         "character-entities-legacy@3.0.0",
         "character-reference-invalid@2.0.1",
         "decode-named-character-reference@1.2.0",
