@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![CI](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/actions/workflows/codeql.yml/badge.svg)](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/security/code-scanning)
+![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdpuse%2Fdpuse-tool-micromark-markdown-parser%2Fmain%2Fcode-health-reports%2Fvitest%2Fbadge.json)
 [![DPUse version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.dpuse.app%2Fconfigs%2Fdpuse-tool-micromark-markdown-parser&query=%24.data.version&prefix=v&label=DPUse&color=blue)](https://github.com/dpuse/dpuse-tool-micromark-markdown-parser/releases/latest)
 [![npm version](https://img.shields.io/npm/v/@dpuse/dpuse-tool-micromark-markdown-parser?label=npm)](https://www.npmjs.com/package/@dpuse/dpuse-tool-micromark-markdown-parser)
 
@@ -14,15 +15,9 @@ A library that wraps the Micromark markdown parser and Speed Highlight code high
 
 ## About DPUse
 
-DPUse (Data Positioning & Use) is a browser-based app that helps you prepare your data for use in two main steps: Sourcing and Contextualising. Once your data is contextualised, Presentations and Cookbooks give you two ways to put it to use.
+DPUse (Data Positioning & Use) is a browser-based app that gathers your data and puts it in context. You can then explore it through ready-made presentations or follow recipes to build your own data apps.
 
-**Sourcing** uses Connectors to link to applications, databases, file stores, and curated datasets. These Connections help you set up tabular Data Views from your sources.
-
-**Contextualising** maps events from your Data Views to detailed Context Models. These models give the DPUse Engine the structure it needs to create clear transactions, facts, or observations.
-
-**Presentations** use ready-made Presenters to show your contextualised data in a meaningful way as soon as it's ready.
-
-**Cookbooks** of Recipes guide you in building Data Apps, and additional Presenters, with your contextualised data using your preferred tools.
+Read more in [About DPUse](https://www.dpuse.app/guide/getting-started/what-is-dpuse).
 
 ## Introduction
 
@@ -51,7 +46,7 @@ This [package](https://www.npmjs.com/package/@dpuse/dpuse-tool-micromark-markdow
 npm install @dpuse/dpuse-tool-micromark-markdown-parser
 ```
 
-_Requires [Node.js](https://nodejs.org/) 24 or later, [npm](https://www.npmjs.com/) 12 or later._
+_Requires [Node.js](https://nodejs.org/) 26 or later, [npm](https://www.npmjs.com/) 12 or later._
 
 To work on the source instead, clone this repository.
 
@@ -129,14 +124,14 @@ The dependency tree below shows how each package in the table above is reached �
         - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
     - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
     - **[parse-entities](https://github.com/wooorm/parse-entities)** 4.0.2 — 23 mths ago: 2024-12-13 ⚠️
-        - **[character-entities-legacy](https://github.com/wooorm/character-entities-legacy)** 3.0.0 — 60 mths ago: 2021-10-29 ⚠️
+        - **[character-entities-legacy](https://github.com/wooorm/character-entities-legacy)** 3.0.0 — 61 mths ago: 2021-10-29 ⚠️
         - **[character-reference-invalid](https://github.com/wooorm/character-reference-invalid)** 2.0.1 — 61 mths ago: 2021-10-27 ⚠️
         - **[decode-named-character-reference](https://github.com/wooorm/decode-named-character-reference)** 1.2.0 — 17 mths ago: 2025-06-14 ⚠️ → latest: 1.3.0 — 10 mths ago: 2026-01-19 ⚠️ ❗
-        - **[is-alphanumerical](https://github.com/wooorm/is-alphanumerical)** 2.0.1 — 60 mths ago: 2021-11-04 ⚠️
-            - **[is-alphabetical](https://github.com/wooorm/is-alphabetical)** 2.0.1 — 60 mths ago: 2021-11-04 ⚠️
-            - **[is-decimal](https://github.com/wooorm/is-decimal)** 2.0.1 — 60 mths ago: 2021-11-04 ⚠️
-        - **[is-decimal](https://github.com/wooorm/is-decimal)** 2.0.1 — 60 mths ago: 2021-11-04 ⚠️
-        - **[is-hexadecimal](https://github.com/wooorm/is-hexadecimal)** 2.0.1 — 60 mths ago: 2021-11-04 ⚠️
+        - **[is-alphanumerical](https://github.com/wooorm/is-alphanumerical)** 2.0.1 — 61 mths ago: 2021-11-04 ⚠️
+            - **[is-alphabetical](https://github.com/wooorm/is-alphabetical)** 2.0.1 — 61 mths ago: 2021-11-04 ⚠️
+            - **[is-decimal](https://github.com/wooorm/is-decimal)** 2.0.1 — 61 mths ago: 2021-11-04 ⚠️
+        - **[is-decimal](https://github.com/wooorm/is-decimal)** 2.0.1 — 61 mths ago: 2021-11-04 ⚠️
+        - **[is-hexadecimal](https://github.com/wooorm/is-hexadecimal)** 2.0.1 — 61 mths ago: 2021-11-04 ⚠️
 - **[micromark-extension-gfm-table](https://github.com/micromark/micromark-extension-gfm-table)** 2.1.2 — 2 mths ago: 2026-09-11
     - **[micromark-factory-space](https://github.com/micromark/micromark)** 2.0.1 — 24 mths ago: 2024-11-12 ⚠️ → latest: 2.1.0 — 2 mths ago: 2026-09-26 ❗
     - **[micromark-util-character](https://github.com/micromark/micromark)** 2.1.1 — 24 mths ago: 2024-11-12 ⚠️
