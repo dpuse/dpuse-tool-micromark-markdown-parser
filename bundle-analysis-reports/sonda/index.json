@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-11-28T12:03:00.457Z",
+    "generatedAt": "2026-12-19T16:48:41.563Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -21,8 +21,8 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 7792,
-      "gzip": 821,
+      "uncompressed": 7471,
+      "gzip": 666,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -104,7 +104,7 @@
       "uncompressed": 385,
       "gzip": 156,
       "brotli": 0,
-      "parent": "dist/dist-CKz4NGMh.js"
+      "parent": "dist/dist-NQGYwsJv.js"
     },
     {
       "kind": "chunk",
@@ -171,10 +171,10 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 140,
-      "gzip": 99,
+      "uncompressed": 144,
+      "gzip": 100,
       "brotli": 0,
-      "parent": "dist/http-BOikkMuU.js"
+      "parent": "dist/http-D69rAphp.js"
     },
     {
       "kind": "chunk",
@@ -281,30 +281,30 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1873,
-      "gzip": 286,
+      "uncompressed": 1812,
+      "gzip": 277,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1183,
+      "uncompressed": 1178,
       "gzip": 251,
       "brotli": 0,
-      "parent": "dist/micromark-extension-gfm-table-CEkUbZPg.js"
+      "parent": "dist/micromark-extension-gfm-table-ulqSjx6Y.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 233,
-      "gzip": 127,
+      "uncompressed": 231,
+      "gzip": 126,
       "brotli": 0,
-      "parent": "dist/micromark-factory-space-DcuWtNLJ.js"
+      "parent": "dist/micromark-factory-space-ZfW7b3Qm.js"
     },
     {
       "kind": "chunk",
@@ -314,7 +314,7 @@
       "uncompressed": 233,
       "gzip": 140,
       "brotli": 0,
-      "parent": "dist/micromark-factory-whitespace-DQddvlEi.js"
+      "parent": "dist/micromark-factory-whitespace-CvWpcEaI.js"
     },
     {
       "kind": "chunk",
@@ -494,9 +494,9 @@
     },
     {
       "kind": "asset",
-      "name": "dist/dist-CKz4NGMh.js",
+      "name": "dist/dist-NQGYwsJv.js",
       "type": "script",
-      "uncompressed": 4964,
+      "uncompressed": 4960,
       "gzip": 1960,
       "brotli": 0
     },
@@ -512,8 +512,8 @@
       "kind": "asset",
       "name": "dist/dpuse-tool-micromark-markdown-parser.es.js",
       "type": "script",
-      "uncompressed": 75752,
-      "gzip": 19168,
+      "uncompressed": 74436,
+      "gzip": 18527,
       "brotli": 0
     },
     {
@@ -558,10 +558,10 @@
     },
     {
       "kind": "asset",
-      "name": "dist/http-BOikkMuU.js",
+      "name": "dist/http-D69rAphp.js",
       "type": "script",
-      "uncompressed": 1976,
-      "gzip": 1084,
+      "uncompressed": 1972,
+      "gzip": 1083,
       "brotli": 0
     },
     {
@@ -606,10 +606,10 @@
     },
     {
       "kind": "asset",
-      "name": "dist/languages-DGFg_hid.js",
+      "name": "dist/languages-CP5Nv-kL.js",
       "type": "script",
       "uncompressed": 1572,
-      "gzip": 682,
+      "gzip": 684,
       "brotli": 0
     },
     {
@@ -654,31 +654,31 @@
     },
     {
       "kind": "asset",
-      "name": "dist/micromark-extension-directive-BUc6O6Ix.js",
+      "name": "dist/micromark-extension-directive-C3OUfwlt.js",
       "type": "script",
-      "uncompressed": 18610,
-      "gzip": 5141,
+      "uncompressed": 18452,
+      "gzip": 5125,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/micromark-extension-gfm-table-CEkUbZPg.js",
+      "name": "dist/micromark-extension-gfm-table-ulqSjx6Y.js",
       "type": "script",
-      "uncompressed": 9840,
-      "gzip": 2795,
+      "uncompressed": 9800,
+      "gzip": 2788,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/micromark-factory-space-DcuWtNLJ.js",
+      "name": "dist/micromark-factory-space-ZfW7b3Qm.js",
       "type": "script",
-      "uncompressed": 959,
-      "gzip": 490,
+      "uncompressed": 949,
+      "gzip": 481,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/micromark-factory-whitespace-DQddvlEi.js",
+      "name": "dist/micromark-factory-whitespace-CvWpcEaI.js",
       "type": "script",
       "uncompressed": 631,
       "gzip": 406,
@@ -792,10 +792,10 @@
       "name": "node_modules/@speed-highlight/core/dist/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4579,
+      "uncompressed": 4575,
       "gzip": 1804,
       "brotli": 0,
-      "parent": "dist/dist-CKz4NGMh.js"
+      "parent": "dist/dist-NQGYwsJv.js"
     },
     {
       "kind": "filesystem",
@@ -996,10 +996,10 @@
       "name": "node_modules/@speed-highlight/core/dist/languages/http.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1836,
-      "gzip": 985,
+      "uncompressed": 1828,
+      "gzip": 983,
       "brotli": 0,
-      "parent": "dist/http-BOikkMuU.js"
+      "parent": "dist/http-D69rAphp.js"
     },
     {
       "kind": "filesystem",
@@ -1409,9 +1409,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 656,
-      "gzip": 302,
+      "gzip": 305,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -1428,7 +1428,7 @@
       "uncompressed": 332,
       "gzip": 148,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -1445,7 +1445,7 @@
       "uncompressed": 196,
       "gzip": 139,
       "brotli": 0,
-      "parent": "dist/micromark-factory-whitespace-DQddvlEi.js"
+      "parent": "dist/micromark-factory-whitespace-CvWpcEaI.js"
     },
     {
       "kind": "filesystem",
@@ -1459,10 +1459,10 @@
       "name": "node_modules/is-alphabetical/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 120,
-      "gzip": 97,
+      "uncompressed": 118,
+      "gzip": 96,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -1476,10 +1476,10 @@
       "name": "node_modules/is-alphanumerical/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 39,
-      "gzip": 44,
+      "uncompressed": 37,
+      "gzip": 45,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -1496,7 +1496,7 @@
       "uncompressed": 97,
       "gzip": 88,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -1511,9 +1511,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 142,
-      "gzip": 102,
+      "gzip": 103,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -1534,8 +1534,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/attention.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2437,
-      "gzip": 609,
+      "uncompressed": 2424,
+      "gzip": 600,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1551,8 +1551,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/autolink.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1264,
-      "gzip": 303,
+      "uncompressed": 1254,
+      "gzip": 299,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1568,8 +1568,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/blank-line.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 198,
-      "gzip": 106,
+      "uncompressed": 184,
+      "gzip": 101,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1585,8 +1585,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/block-quote.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 852,
-      "gzip": 263,
+      "uncompressed": 822,
+      "gzip": 252,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1602,8 +1602,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/character-escape.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 356,
-      "gzip": 125,
+      "uncompressed": 342,
+      "gzip": 120,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1619,8 +1619,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/character-reference.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1045,
-      "gzip": 248,
+      "uncompressed": 1031,
+      "gzip": 243,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1636,8 +1636,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/code-fenced.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2703,
-      "gzip": 558,
+      "uncompressed": 2671,
+      "gzip": 524,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1653,7 +1653,7 @@
       "name": "node_modules/micromark-core-commonmark/lib/code-indented.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1015,
+      "uncompressed": 995,
       "gzip": 294,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
@@ -1670,8 +1670,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/code-text.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1602,
-      "gzip": 433,
+      "uncompressed": 1578,
+      "gzip": 422,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1687,8 +1687,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/content.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1057,
-      "gzip": 339,
+      "uncompressed": 1031,
+      "gzip": 326,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1704,8 +1704,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/definition.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1287,
-      "gzip": 341,
+      "uncompressed": 1263,
+      "gzip": 328,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1721,8 +1721,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/hard-break-escape.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 231,
-      "gzip": 111,
+      "uncompressed": 217,
+      "gzip": 105,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1738,8 +1738,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/heading-atx.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1329,
-      "gzip": 354,
+      "uncompressed": 1305,
+      "gzip": 345,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1755,8 +1755,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/html-flow.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4422,
-      "gzip": 845,
+      "uncompressed": 4382,
+      "gzip": 821,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1772,8 +1772,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/html-text.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3082,
-      "gzip": 531,
+      "uncompressed": 3068,
+      "gzip": 522,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1789,8 +1789,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/label-end.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3706,
-      "gzip": 821,
+      "uncompressed": 3649,
+      "gzip": 795,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1806,8 +1806,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/label-start-image.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 481,
-      "gzip": 180,
+      "uncompressed": 466,
+      "gzip": 176,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1823,8 +1823,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/label-start-link.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 359,
-      "gzip": 163,
+      "uncompressed": 344,
+      "gzip": 158,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1840,8 +1840,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/line-ending.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 186,
-      "gzip": 100,
+      "uncompressed": 171,
+      "gzip": 94,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1857,8 +1857,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/list.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2986,
-      "gzip": 632,
+      "uncompressed": 2931,
+      "gzip": 604,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1874,8 +1874,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/setext-underline.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1340,
-      "gzip": 415,
+      "uncompressed": 1316,
+      "gzip": 403,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1891,8 +1891,8 @@
       "name": "node_modules/micromark-core-commonmark/lib/thematic-break.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 480,
-      "gzip": 179,
+      "uncompressed": 434,
+      "gzip": 168,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -1915,10 +1915,10 @@
       "name": "node_modules/micromark-extension-directive/lib/directive-container.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3244,
-      "gzip": 762,
+      "uncompressed": 3216,
+      "gzip": 755,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -1932,10 +1932,10 @@
       "name": "node_modules/micromark-extension-directive/lib/directive-leaf.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1177,
-      "gzip": 322,
+      "uncompressed": 1157,
+      "gzip": 312,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -1949,10 +1949,10 @@
       "name": "node_modules/micromark-extension-directive/lib/directive-text.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1157,
-      "gzip": 330,
+      "uncompressed": 1133,
+      "gzip": 314,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -1966,10 +1966,10 @@
       "name": "node_modules/micromark-extension-directive/lib/factory-attributes.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2347,
-      "gzip": 519,
+      "uncompressed": 2343,
+      "gzip": 523,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -1983,10 +1983,10 @@
       "name": "node_modules/micromark-extension-directive/lib/factory-label.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 842,
-      "gzip": 284,
+      "uncompressed": 838,
+      "gzip": 287,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -2000,10 +2000,10 @@
       "name": "node_modules/micromark-extension-directive/lib/factory-name.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 324,
+      "uncompressed": 320,
       "gzip": 152,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -2017,10 +2017,10 @@
       "name": "node_modules/micromark-extension-directive/lib/html.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3013,
-      "gzip": 610,
+      "uncompressed": 3005,
+      "gzip": 621,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -2037,7 +2037,7 @@
       "uncompressed": 67,
       "gzip": 64,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -2061,7 +2061,7 @@
       "uncompressed": 717,
       "gzip": 331,
       "brotli": 0,
-      "parent": "dist/micromark-extension-gfm-table-CEkUbZPg.js"
+      "parent": "dist/micromark-extension-gfm-table-ulqSjx6Y.js"
     },
     {
       "kind": "filesystem",
@@ -2078,7 +2078,7 @@
       "uncompressed": 1755,
       "gzip": 482,
       "brotli": 0,
-      "parent": "dist/micromark-extension-gfm-table-CEkUbZPg.js"
+      "parent": "dist/micromark-extension-gfm-table-ulqSjx6Y.js"
     },
     {
       "kind": "filesystem",
@@ -2093,9 +2093,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 505,
-      "gzip": 239,
+      "gzip": 238,
       "brotli": 0,
-      "parent": "dist/micromark-extension-gfm-table-CEkUbZPg.js"
+      "parent": "dist/micromark-extension-gfm-table-ulqSjx6Y.js"
     },
     {
       "kind": "filesystem",
@@ -2109,10 +2109,10 @@
       "name": "node_modules/micromark-extension-gfm-table/lib/syntax.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5680,
-      "gzip": 1492,
+      "uncompressed": 5645,
+      "gzip": 1486,
       "brotli": 0,
-      "parent": "dist/micromark-extension-gfm-table-CEkUbZPg.js"
+      "parent": "dist/micromark-extension-gfm-table-ulqSjx6Y.js"
     },
     {
       "kind": "filesystem",
@@ -2126,8 +2126,8 @@
       "name": "node_modules/micromark-factory-destination/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1125,
-      "gzip": 279,
+      "uncompressed": 1121,
+      "gzip": 277,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2143,8 +2143,8 @@
       "name": "node_modules/micromark-factory-label/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 773,
-      "gzip": 253,
+      "uncompressed": 769,
+      "gzip": 251,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2160,10 +2160,10 @@
       "name": "node_modules/micromark-factory-space/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 212,
-      "gzip": 133,
+      "uncompressed": 208,
+      "gzip": 130,
       "brotli": 0,
-      "parent": "dist/micromark-factory-space-DcuWtNLJ.js"
+      "parent": "dist/micromark-factory-space-ZfW7b3Qm.js"
     },
     {
       "kind": "filesystem",
@@ -2177,8 +2177,8 @@
       "name": "node_modules/micromark-factory-title/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 726,
-      "gzip": 219,
+      "uncompressed": 722,
+      "gzip": 218,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2197,7 +2197,7 @@
       "uncompressed": 202,
       "gzip": 126,
       "brotli": 0,
-      "parent": "dist/micromark-factory-whitespace-DQddvlEi.js"
+      "parent": "dist/micromark-factory-whitespace-CvWpcEaI.js"
     },
     {
       "kind": "filesystem",
@@ -2211,10 +2211,10 @@
       "name": "node_modules/micromark-util-character/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 514,
-      "gzip": 230,
+      "uncompressed": 510,
+      "gzip": 226,
       "brotli": 0,
-      "parent": "dist/micromark-factory-space-DcuWtNLJ.js"
+      "parent": "dist/micromark-factory-space-ZfW7b3Qm.js"
     },
     {
       "kind": "filesystem",
@@ -2228,8 +2228,8 @@
       "name": "node_modules/micromark-util-chunked/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 387,
-      "gzip": 163,
+      "uncompressed": 385,
+      "gzip": 162,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2263,7 +2263,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 690,
-      "gzip": 217,
+      "gzip": 216,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2280,7 +2280,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 269,
-      "gzip": 135,
+      "gzip": 134,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2296,8 +2296,8 @@
       "name": "node_modules/micromark-util-edit-map/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 803,
-      "gzip": 283,
+      "uncompressed": 799,
+      "gzip": 281,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2313,8 +2313,8 @@
       "name": "node_modules/micromark-util-encode/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 153,
-      "gzip": 96,
+      "uncompressed": 149,
+      "gzip": 95,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2330,8 +2330,8 @@
       "name": "node_modules/micromark-util-html-tag-name/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 442,
-      "gzip": 213,
+      "uncompressed": 438,
+      "gzip": 209,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2348,7 +2348,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 106,
-      "gzip": 75,
+      "gzip": 74,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2365,7 +2365,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 156,
-      "gzip": 103,
+      "gzip": 102,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2382,7 +2382,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 840,
-      "gzip": 316,
+      "gzip": 314,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2398,8 +2398,8 @@
       "name": "node_modules/micromark-util-subtokenize/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2221,
-      "gzip": 644,
+      "uncompressed": 2218,
+      "gzip": 643,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2415,8 +2415,8 @@
       "name": "node_modules/micromark-util-subtokenize/lib/splice-buffer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1746,
-      "gzip": 403,
+      "uncompressed": 1742,
+      "gzip": 398,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2432,8 +2432,8 @@
       "name": "node_modules/micromark/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 127,
-      "gzip": 89,
+      "uncompressed": 124,
+      "gzip": 86,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2449,8 +2449,8 @@
       "name": "node_modules/micromark/lib/compile.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 8160,
-      "gzip": 1772,
+      "uncompressed": 7877,
+      "gzip": 1657,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2466,8 +2466,8 @@
       "name": "node_modules/micromark/lib/constructs.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 448,
-      "gzip": 179,
+      "uncompressed": 441,
+      "gzip": 173,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2483,8 +2483,8 @@
       "name": "node_modules/micromark/lib/create-tokenizer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3719,
-      "gzip": 1045,
+      "uncompressed": 3667,
+      "gzip": 1011,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2500,8 +2500,8 @@
       "name": "node_modules/micromark/lib/initialize/content.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 599,
-      "gzip": 215,
+      "uncompressed": 587,
+      "gzip": 211,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2517,8 +2517,8 @@
       "name": "node_modules/micromark/lib/initialize/document.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2709,
-      "gzip": 734,
+      "uncompressed": 2701,
+      "gzip": 725,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2534,8 +2534,8 @@
       "name": "node_modules/micromark/lib/initialize/flow.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 524,
-      "gzip": 168,
+      "uncompressed": 510,
+      "gzip": 165,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2551,8 +2551,8 @@
       "name": "node_modules/micromark/lib/initialize/text.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1894,
-      "gzip": 612,
+      "uncompressed": 1882,
+      "gzip": 600,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2568,8 +2568,8 @@
       "name": "node_modules/micromark/lib/parse.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 254,
-      "gzip": 134,
+      "uncompressed": 250,
+      "gzip": 132,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2585,8 +2585,8 @@
       "name": "node_modules/micromark/lib/postprocess.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 46,
-      "gzip": 46,
+      "uncompressed": 43,
+      "gzip": 44,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2602,8 +2602,8 @@
       "name": "node_modules/micromark/lib/preprocess.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 839,
-      "gzip": 336,
+      "uncompressed": 835,
+      "gzip": 332,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2626,10 +2626,10 @@
       "name": "node_modules/parse-entities/lib/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3180,
-      "gzip": 1029,
+      "uncompressed": 3179,
+      "gzip": 1034,
       "brotli": 0,
-      "parent": "dist/micromark-extension-directive-BUc6O6Ix.js"
+      "parent": "dist/micromark-extension-directive-C3OUfwlt.js"
     },
     {
       "kind": "filesystem",
@@ -2643,8 +2643,8 @@
       "name": "src/formula.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1919,
-      "gzip": 532,
+      "uncompressed": 1913,
+      "gzip": 529,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     },
@@ -2660,8 +2660,8 @@
       "name": "src/index.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3787,
-      "gzip": 1078,
+      "uncompressed": 3773,
+      "gzip": 1063,
       "brotli": 0,
       "parent": "dist/dpuse-tool-micromark-markdown-parser.es.js"
     }
@@ -2957,7 +2957,7 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/dist-CKz4NGMh.js",
+      "source": "dist/dist-NQGYwsJv.js",
       "target": "node_modules/@speed-highlight/core/dist/index.js",
       "original": null
     },
@@ -2999,7 +2999,7 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/http-BOikkMuU.js",
+      "source": "dist/http-D69rAphp.js",
       "target": "node_modules/@speed-highlight/core/dist/languages/http.js",
       "original": null
     },
@@ -3065,13 +3065,13 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/micromark-extension-directive-BUc6O6Ix.js",
+      "source": "dist/micromark-extension-directive-C3OUfwlt.js",
       "target": "node_modules/micromark-extension-directive/index.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/micromark-extension-gfm-table-CEkUbZPg.js",
+      "source": "dist/micromark-extension-gfm-table-ulqSjx6Y.js",
       "target": "node_modules/micromark-extension-gfm-table/index.js",
       "original": null
     },
