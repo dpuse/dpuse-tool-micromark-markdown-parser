@@ -1,23 +1,15 @@
 // ── External Dependencies & Registrations
 import type * as SpeedHighlight from '@speed-highlight/core';
-import type { Directive } from 'micromark-extension-directive';
 import { micromark } from 'micromark';
 import type { CompileContext, Extension, HtmlExtension, Token } from 'micromark-util-types';
+import { type Directive, directive, directiveHtml } from 'micromark-extension-directive';
+import { gfmTable, gfmTableHtml } from 'micromark-extension-gfm-table';
+
+// ── DPUse Framework
+import type { HighlightingMarkdownParserInterface, MarkdownRenderOptions } from '@dpuse/dpuse-shared';
 
 // ── Local Framework
 import { generateMathML } from '@/formula';
-
-// ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
-
-interface LoadedExtension {
-    extension: Extension;
-    htmlExtension: HtmlExtension;
-}
-
-export interface RenderOptions {
-    directives?: boolean;
-    tables?: boolean;
-}
 
 // ── Constants ────────────────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -27,19 +19,24 @@ const ESCAPE_MAP: Record<'&' | '<' | '>' | '"' | "'", string> = { '&': '&amp;', 
 
 const codeBlockHTMLExtension = createCodeBlockHtmlExtension();
 
+// The directive and table extensions are part of this module, not loaded when first asked for, because every caller asks
+// for both and 'render' could not return its HTML at once if it had to wait for them.
+const directiveExtension = directive();
+const directiveHTMLExtension = directiveHtml({ note: handleNoteDirective });
+const tableExtension = gfmTable();
+const tableHTMLExtension = gfmTableHtml();
+
 const state = {
     colorModeId: 'light',
     darkThemeCssText: undefined as string | undefined,
-    directiveExtensionPromise: undefined as Promise<LoadedExtension> | undefined,
     lightThemeCssText: undefined as string | undefined,
     speedHighlight: undefined as typeof SpeedHighlight | undefined,
-    speedHighlightPromise: undefined as Promise<typeof SpeedHighlight> | undefined,
-    tableExtensionPromise: undefined as Promise<LoadedExtension> | undefined
+    speedHighlightPromise: undefined as Promise<typeof SpeedHighlight> | undefined
 };
 
 // ── Tools ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-export class Tool {
+export class Tool implements HighlightingMarkdownParserInterface {
     // ── Actions ──────────────────────────────────────────────────────────────────────────────────────────────────────
 
     // Highligh previously rendered markdown.
@@ -66,27 +63,17 @@ export class Tool {
     }
 
     // Render markdown.
-    async render(markdown: string, options?: RenderOptions): Promise<string> {
+    render(markdown: string, options?: MarkdownRenderOptions): string {
         const extensions: Extension[] = [];
         const htmlExtensions: HtmlExtension[] = [codeBlockHTMLExtension];
 
         if (options?.directives ?? false) {
-            state.directiveExtensionPromise ??= (async (): Promise<LoadedExtension> => {
-                const module = await import('micromark-extension-directive');
-                return { extension: module.directive(), htmlExtension: module.directiveHtml({ note: handleNoteDirective }) };
-            })();
-            const { extension, htmlExtension } = await state.directiveExtensionPromise;
-            extensions.push(extension);
-            htmlExtensions.push(htmlExtension);
+            extensions.push(directiveExtension);
+            htmlExtensions.push(directiveHTMLExtension);
         }
         if (options?.tables ?? false) {
-            state.tableExtensionPromise ??= (async (): Promise<LoadedExtension> => {
-                const module = await import('micromark-extension-gfm-table');
-                return { extension: module.gfmTable(), htmlExtension: module.gfmTableHtml() };
-            })();
-            const { extension, htmlExtension } = await state.tableExtensionPromise;
-            extensions.push(extension);
-            htmlExtensions.push(htmlExtension);
+            extensions.push(tableExtension);
+            htmlExtensions.push(tableHTMLExtension);
         }
 
         return micromark(markdown, { allowDangerousHtml: false, allowDangerousProtocol: false, extensions, htmlExtensions });
